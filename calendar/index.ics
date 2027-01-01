@@ -2,74 +2,29 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Brabantse Wal Agenda//NL
 BEGIN:VEVENT
-SUMMARY:Cesar: Het verhaal van een drummer
-DTSTART;VALUE=DATE:20261230
-UID:48b5ddffa70069c48e034ad5e11858d3@brabantsewal.ics
-DESCRIPTION:Cesar: Het verhaal van een drummer\nCesar: Het verhaal van een
-  drummer\nwoensdag 30 december\nBERGEN OP ZOOM
-LOCATION:BERGEN OP ZOOM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bezoek St. Gertrudiskerk en beklimming Peperbus
-DTSTART;VALUE=DATE:20270425
-UID:b94a997531ab10a0ea6c5aedf374d30f@brabantsewal.ics
-DESCRIPTION:Bezoek St. Gertrudiskerk en beklimming Peperbus\nBezoek St. Ge
- rtrudiskerk en beklimming Peperbus\nt/m 25 april 2027\nBERGEN OP ZOOM
-LOCATION:BERGEN OP ZOOM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ProefMei's Oliebollenconcert
-DTSTART;VALUE=DATE:20261230
-UID:3609aab80434aed02341e5cabf77d6d4@brabantsewal.ics
-DESCRIPTION:ProefMei's Oliebollenconcert\nProefMei's Oliebollenconcert\nwo
- ensdag 30 december\nBERGEN OP ZOOM
-LOCATION:BERGEN OP ZOOM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Simsala Saartje (4+)
-DTSTART;VALUE=DATE:20261230
-UID:83bcebc994253e7dd202de420b9448c4@brabantsewal.ics
-DESCRIPTION:Simsala Saartje (4+)\nSimsala Saartje (4+)\nwoensdag 30 decemb
- er\nBERGEN OP ZOOM
-LOCATION:BERGEN OP ZOOM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bezoek Torenkamer Gradatus
-DTSTART;VALUE=DATE:20270425
-UID:705ed78f2634e290f0c9c8afd38863dd@brabantsewal.ics
-DESCRIPTION:Bezoek Torenkamer Gradatus\nBezoek Torenkamer Gradatus\nt/m 25
-  april 2027\nBERGEN OP ZOOM
-LOCATION:BERGEN OP ZOOM
+SUMMARY:IJsfestijn Steenbergen
+DTSTART;VALUE=DATE:20270103
+UID:b8c4b9a1fd0817031b0c4461776852e2@brabantsewal.ics
+DESCRIPTION:IJsfestijn Steenbergen\nIJsfestijn Steenbergen\nt/m 3 januari
+ \nSTEENBERGEN NB
+LOCATION:STEENBERGEN NB
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Bergs Winterparadijs
 DTSTART;VALUE=DATE:20270103
 UID:53496b5cd032adaa6a8c6bbedd096517@brabantsewal.ics
-DESCRIPTION:Bergs Winterparadijs\nBergs Winterparadijs\nt/m 3 januari 2027
- \nBERGEN OP ZOOM
+DESCRIPTION:Bergs Winterparadijs\nBergs Winterparadijs\nt/m 3 januari\nBER
+ GEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:IJsfestijn Steenbergen
-DTSTART;VALUE=DATE:20270103
-UID:b8c4b9a1fd0817031b0c4461776852e2@brabantsewal.ics
-DESCRIPTION:IJsfestijn Steenbergen\nIJsfestijn Steenbergen\nt/m 3 januari 
- 2027\nSTEENBERGEN NB
-LOCATION:STEENBERGEN NB
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:IJsbaan Hoogerheide
 DTSTART;VALUE=DATE:20270103
 UID:76e90245831cab12fa8175ebd278c584@brabantsewal.ics
-DESCRIPTION:IJsbaan Hoogerheide\nIJsbaan Hoogerheide\nt/m 3 januari 2027\n
- HOOGERHEIDE
+DESCRIPTION:IJsbaan Hoogerheide\nIJsbaan Hoogerheide\nt/m 3 januari\nHOOGE
+ RHEIDE
 LOCATION:HOOGERHEIDE
 STATUS:CONFIRMED
 END:VEVENT
@@ -77,17 +32,8 @@ BEGIN:VEVENT
 SUMMARY:Crazy Little Things
 DTSTART;VALUE=DATE:20270102
 UID:b7cf3b2252ac905caf435a4d1c2fdebc@brabantsewal.ics
-DESCRIPTION:Crazy Little Things\nCrazy Little Things\nzaterdag 2 januari 2
- 027\nBERGEN OP ZOOM
-LOCATION:BERGEN OP ZOOM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Fien & Teun
-DTSTART;VALUE=DATE:20270102
-UID:7b7bc5066c7cd42111da6190752054f4@brabantsewal.ics
-DESCRIPTION:Fien & Teun\nFien & Teun\nzaterdag 2 januari 2027\nBERGEN OP Z
- OOM
+DESCRIPTION:Crazy Little Things\nCrazy Little Things\nzaterdag 2 januari\n
+ BERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -96,16 +42,33 @@ SUMMARY:Archeologietour Verborgen Vesting
 DTSTART;VALUE=DATE:20270102
 UID:05a8aca0c6b614ba0092180e5a30120a@brabantsewal.ics
 DESCRIPTION:Archeologietour Verborgen Vesting\nArcheologietour Verborgen V
- esting\n2 januari 2027 t/m 4 december 2027\nBERGEN OP ZOOM
+ esting\n2 januari t/m 4 december\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Bezoek Stadhuis
+SUMMARY:Fien & Teun
+DTSTART;VALUE=DATE:20270102
+UID:7b7bc5066c7cd42111da6190752054f4@brabantsewal.ics
+DESCRIPTION:Fien & Teun\nFien & Teun\nzaterdag 2 januari\nBERGEN OP ZOOM
+LOCATION:BERGEN OP ZOOM
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bezoek St. Gertrudiskerk en beklimming Peperbus
 DTSTART;VALUE=DATE:20270425
-UID:7d160148c5a6183b1b1ea70079d27f8e@brabantsewal.ics
-DESCRIPTION:Bezoek Stadhuis\nBezoek Stadhuis\nt/m 25 april 2027\nBERGEN OP
-  ZOOM
+UID:b94a997531ab10a0ea6c5aedf374d30f@brabantsewal.ics
+DESCRIPTION:Bezoek St. Gertrudiskerk en beklimming Peperbus\nBezoek St. Ge
+ rtrudiskerk en beklimming Peperbus\nt/m 25 april\nBERGEN OP ZOOM
+LOCATION:BERGEN OP ZOOM
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bezoek Torenkamer Gradatus
+DTSTART;VALUE=DATE:20270425
+UID:705ed78f2634e290f0c9c8afd38863dd@brabantsewal.ics
+DESCRIPTION:Bezoek Torenkamer Gradatus\nBezoek Torenkamer Gradatus\nt/m 25
+  april\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -113,8 +76,7 @@ BEGIN:VEVENT
 SUMMARY:Bezoek Synagoge
 DTSTART;VALUE=DATE:20270425
 UID:47cec75703d5c6facde413cde2b5c303@brabantsewal.ics
-DESCRIPTION:Bezoek Synagoge\nBezoek Synagoge\nt/m 25 april 2027\nBERGEN OP
-  ZOOM
+DESCRIPTION:Bezoek Synagoge\nBezoek Synagoge\nt/m 25 april\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -122,8 +84,25 @@ BEGIN:VEVENT
 SUMMARY:Bezoek Gevangenpoort
 DTSTART;VALUE=DATE:20270425
 UID:d49640edea93ab96f9cbc60a0a558fde@brabantsewal.ics
-DESCRIPTION:Bezoek Gevangenpoort\nBezoek Gevangenpoort\nt/m 25 april 2027
- \nBERGEN OP ZOOM
+DESCRIPTION:Bezoek Gevangenpoort\nBezoek Gevangenpoort\nt/m 25 april\nBERG
+ EN OP ZOOM
+LOCATION:BERGEN OP ZOOM
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bezoek Stadhuis
+DTSTART;VALUE=DATE:20270425
+UID:7d160148c5a6183b1b1ea70079d27f8e@brabantsewal.ics
+DESCRIPTION:Bezoek Stadhuis\nBezoek Stadhuis\nt/m 25 april\nBERGEN OP ZOOM
+LOCATION:BERGEN OP ZOOM
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Pippi en de piratenfamilie
+DTSTART;VALUE=DATE:20270103
+UID:1cc02a8f1ab94166d0e22973704c949e@brabantsewal.ics
+DESCRIPTION:Pippi en de piratenfamilie\nPippi en de piratenfamilie\nzondag
+  3 januari\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -132,17 +111,8 @@ SUMMARY:ATB-toertocht Huijbergen
 DTSTART;VALUE=DATE:20270103
 UID:87f75c4382bcd22cc317be17c3be0199@brabantsewal.ics
 DESCRIPTION:ATB-toertocht Huijbergen\nATB-toertocht Huijbergen\nzondag 3 j
- anuari 2027\nHUIJBERGEN
+ anuari\nHUIJBERGEN
 LOCATION:HUIJBERGEN
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Pippi en de piratenfamilie
-DTSTART;VALUE=DATE:20270103
-UID:1cc02a8f1ab94166d0e22973704c949e@brabantsewal.ics
-DESCRIPTION:Pippi en de piratenfamilie\nPippi en de piratenfamilie\nzondag
-  3 januari 2027\nBERGEN OP ZOOM
-LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -150,8 +120,7 @@ SUMMARY:The Cosmic Carnival\, a Tribute to Fleetwood Mac
 DTSTART;VALUE=DATE:20270106
 UID:72080b8630ab8aa78caaf07d3fe3a4ee@brabantsewal.ics
 DESCRIPTION:The Cosmic Carnival\, a Tribute to Fleetwood Mac\nThe Cosmic C
- arnival\, a Tribute to Fleetwood Mac\nwoensdag 6 januari 2027\nBERGEN OP Z
- OOM
+ arnival\, a Tribute to Fleetwood Mac\nwoensdag 6 januari\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -160,7 +129,7 @@ SUMMARY:Al het blauw van de hemel
 DTSTART;VALUE=DATE:20270107
 UID:6f3e6793823ca6f5c6ce02bf4bbabdb9@brabantsewal.ics
 DESCRIPTION:Al het blauw van de hemel\nAl het blauw van de hemel\ndonderda
- g 7 januari 2027\nBERGEN OP ZOOM
+ g 7 januari\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -169,7 +138,7 @@ SUMMARY:Classic Hits in Concert: Beste uit de Top 2000
 DTSTART;VALUE=DATE:20270107
 UID:e9dfc6cb087f273c77766f00bd07e891@brabantsewal.ics
 DESCRIPTION:Classic Hits in Concert: Beste uit de Top 2000\nClassic Hits i
- n Concert: Beste uit de Top 2000\ndonderdag 7 januari 2027\nBERGEN OP ZOOM
+ n Concert: Beste uit de Top 2000\ndonderdag 7 januari\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -177,8 +146,8 @@ BEGIN:VEVENT
 SUMMARY:Coming on Strong
 DTSTART;VALUE=DATE:20270108
 UID:6c933b72c43558a5305211cfb3a56e08@brabantsewal.ics
-DESCRIPTION:Coming on Strong\nComing on Strong\nvrijdag 8 januari 2027\nBE
- RGEN OP ZOOM
+DESCRIPTION:Coming on Strong\nComing on Strong\nvrijdag 8 januari\nBERGEN 
+ OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -186,18 +155,18 @@ BEGIN:VEVENT
 SUMMARY:Pannenkoekentocht
 DTSTART;VALUE=DATE:20270109
 UID:ebfbf0bb531a4e7ecf3fc6c40a15c41a@brabantsewal.ics
-DESCRIPTION:Pannenkoekentocht\nPannenkoekentocht\nzaterdag 9 januari 2027
- \nHUIJBERGEN
+DESCRIPTION:Pannenkoekentocht\nPannenkoekentocht\nzaterdag 9 januari\nHUIJ
+ BERGEN
 LOCATION:HUIJBERGEN
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Girls on Fire 3
+SUMMARY:Mélodie et Santé
 DTSTART;VALUE=DATE:20270109
-UID:c37eae848265c69b3c71ec33c199b533@brabantsewal.ics
-DESCRIPTION:Girls on Fire 3\nGirls on Fire 3\nzaterdag 9 januari 2027\nBER
- GEN OP ZOOM
-LOCATION:BERGEN OP ZOOM
+UID:41fecb9fb5e5708b74a1cf1fca32873a@brabantsewal.ics
+DESCRIPTION:Mélodie et Santé\nMélodie et Santé\nzaterdag 9 januari\nDE
+  HEEN
+LOCATION:DE HEEN
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -205,25 +174,25 @@ SUMMARY:Iris Rulkens met ‘Van Harte’
 DTSTART;VALUE=DATE:20270109
 UID:cba91c585051a462970a86dfa16a2730@brabantsewal.ics
 DESCRIPTION:Iris Rulkens met ‘Van Harte’\nIris Rulkens met ‘Van Hart
- e’\nzaterdag 9 januari 2027\nHOOGERHEIDE
+ e’\nzaterdag 9 januari\nHOOGERHEIDE
 LOCATION:HOOGERHEIDE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Mélodie et Santé
+SUMMARY:Girls on Fire 3
 DTSTART;VALUE=DATE:20270109
-UID:41fecb9fb5e5708b74a1cf1fca32873a@brabantsewal.ics
-DESCRIPTION:Mélodie et Santé\nMélodie et Santé\nzaterdag 9 januari 202
- 7\nDE HEEN
-LOCATION:DE HEEN
+UID:c37eae848265c69b3c71ec33c199b533@brabantsewal.ics
+DESCRIPTION:Girls on Fire 3\nGirls on Fire 3\nzaterdag 9 januari\nBERGEN O
+ P ZOOM
+LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Symphony Meets Swing
+SUMMARY:Sam & Julia (2+)
 DTSTART;VALUE=DATE:20270110
-UID:5de5d79b9525890dcc68b4162117778a@brabantsewal.ics
-DESCRIPTION:Symphony Meets Swing\nSymphony Meets Swing\nzondag 10 januari 
- 2027\nBERGEN OP ZOOM
+UID:4ce1f4e0d2931244e1d6fc82cabf1301@brabantsewal.ics
+DESCRIPTION:Sam & Julia (2+)\nSam & Julia (2+)\nzondag 10 januari\nBERGEN 
+ OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -232,7 +201,16 @@ SUMMARY:Bomen en struiken herkennen in de winter
 DTSTART;VALUE=DATE:20270110
 UID:048f6fb72ea5cb5bf8b9dcbfe82267ce@brabantsewal.ics
 DESCRIPTION:Bomen en struiken herkennen in de winter\nBomen en struiken he
- rkennen in de winter\nzondag 10 januari 2027\nBERGEN OP ZOOM
+ rkennen in de winter\nzondag 10 januari\nBERGEN OP ZOOM
+LOCATION:BERGEN OP ZOOM
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Symphony Meets Swing
+DTSTART;VALUE=DATE:20270110
+UID:5de5d79b9525890dcc68b4162117778a@brabantsewal.ics
+DESCRIPTION:Symphony Meets Swing\nSymphony Meets Swing\nzondag 10 januari
+ \nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -241,17 +219,8 @@ SUMMARY:Nieuwjaarsconcert Fravino
 DTSTART;VALUE=DATE:20270110
 UID:b573fca5185352e5363068ee3feae382@brabantsewal.ics
 DESCRIPTION:Nieuwjaarsconcert Fravino\nNieuwjaarsconcert Fravino\nzondag 1
- 0 januari 2027\nHUIJBERGEN
+ 0 januari\nHUIJBERGEN
 LOCATION:HUIJBERGEN
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Sam & Julia (2+)
-DTSTART;VALUE=DATE:20270110
-UID:4ce1f4e0d2931244e1d6fc82cabf1301@brabantsewal.ics
-DESCRIPTION:Sam & Julia (2+)\nSam & Julia (2+)\nzondag 10 januari 2027\nBE
- RGEN OP ZOOM
-LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -259,7 +228,7 @@ SUMMARY:Hugo de Groot de Musical
 DTSTART;VALUE=DATE:20270112
 UID:38477a09d55effb65cf3250d701d51b7@brabantsewal.ics
 DESCRIPTION:Hugo de Groot de Musical\nHugo de Groot de Musical\ndinsdag 12
-  januari 2027\nBERGEN OP ZOOM
+  januari\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -267,7 +236,7 @@ BEGIN:VEVENT
 SUMMARY:Rob Kemps
 DTSTART;VALUE=DATE:20270113
 UID:bd69147bb04bd14bdfb8484e6ed7c49a@brabantsewal.ics
-DESCRIPTION:Rob Kemps\nRob Kemps\nwoensdag 13 januari 2027\nBERGEN OP ZOOM
+DESCRIPTION:Rob Kemps\nRob Kemps\nwoensdag 13 januari\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -276,15 +245,7 @@ SUMMARY:The Ruggeds – Oddly Satisfying
 DTSTART;VALUE=DATE:20270114
 UID:a24cf2275844e17a09f47ad97be08df2@brabantsewal.ics
 DESCRIPTION:The Ruggeds – Oddly Satisfying\nThe Ruggeds – Oddly Satisf
- ying\ndonderdag 14 januari 2027\nBERGEN OP ZOOM
-LOCATION:BERGEN OP ZOOM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:DeWolff
-DTSTART;VALUE=DATE:20270115
-UID:074ed2dce4d50b6e87e1df763b8fbb65@brabantsewal.ics
-DESCRIPTION:DeWolff\nDeWolff\nvrijdag 15 januari 2027\nBERGEN OP ZOOM
+ ying\ndonderdag 14 januari\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -292,8 +253,16 @@ BEGIN:VEVENT
 SUMMARY:WC Experience
 DTSTART;VALUE=DATE:20270115
 UID:05da4683b665d08817037e7178440e85@brabantsewal.ics
-DESCRIPTION:WC Experience\nWC Experience\nvrijdag 15 januari 2027\nBERGEN 
- OP ZOOM
+DESCRIPTION:WC Experience\nWC Experience\nvrijdag 15 januari\nBERGEN OP ZO
+ OM
+LOCATION:BERGEN OP ZOOM
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:DeWolff
+DTSTART;VALUE=DATE:20270115
+UID:074ed2dce4d50b6e87e1df763b8fbb65@brabantsewal.ics
+DESCRIPTION:DeWolff\nDeWolff\nvrijdag 15 januari\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -301,16 +270,7 @@ BEGIN:VEVENT
 SUMMARY:Neuzebal
 DTSTART;VALUE=DATE:20270116
 UID:1787d78facc08992596518082b266071@brabantsewal.ics
-DESCRIPTION:Neuzebal\nNeuzebal\nzaterdag 16 januari 2027\nBERGEN OP ZOOM
-LOCATION:BERGEN OP ZOOM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Kievitloop
-DTSTART;VALUE=DATE:20270117
-UID:1dbe59d6a2b5579c9d2a9f427b44090e@brabantsewal.ics
-DESCRIPTION:Kievitloop\nKievitloop\n17 januari 2027\, 21 februari 2027 en 
- 21 maart 2027\nBERGEN OP ZOOM
+DESCRIPTION:Neuzebal\nNeuzebal\nzaterdag 16 januari\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -318,8 +278,17 @@ BEGIN:VEVENT
 SUMMARY:Vastenavendwandeling
 DTSTART;VALUE=DATE:20270117
 UID:dd2fae0969a845b4826ea178abe9acc5@brabantsewal.ics
-DESCRIPTION:Vastenavendwandeling\nVastenavendwandeling\n17 januari 2027\, 
- 24 januari 2027 en nog 2 dagen\nBERGEN OP ZOOM
+DESCRIPTION:Vastenavendwandeling\nVastenavendwandeling\n17 januari\, 24 ja
+ nuari en nog 2 dagen\nBERGEN OP ZOOM
+LOCATION:BERGEN OP ZOOM
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Kievitloop
+DTSTART;VALUE=DATE:20270117
+UID:1dbe59d6a2b5579c9d2a9f427b44090e@brabantsewal.ics
+DESCRIPTION:Kievitloop\nKievitloop\n17 januari\, 21 februari en 21 maart\n
+ BERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -327,8 +296,8 @@ BEGIN:VEVENT
 SUMMARY:Life on Stage
 DTSTART;VALUE=DATE:20270118
 UID:b28514f9798e679d25300c9a0c0ca64e@brabantsewal.ics
-DESCRIPTION:Life on Stage\nLife on Stage\nmaandag 18 januari 2027\nBERGEN 
- OP ZOOM
+DESCRIPTION:Life on Stage\nLife on Stage\nmaandag 18 januari\nBERGEN OP ZO
+ OM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -337,7 +306,16 @@ SUMMARY:Mottes Ore - Publieksopname
 DTSTART;VALUE=DATE:20270120
 UID:5a11994db2619e85828506897d16e1d3@brabantsewal.ics
 DESCRIPTION:Mottes Ore - Publieksopname\nMottes Ore - Publieksopname\nwoen
- sdag 20 januari 2027\nBERGEN OP ZOOM
+ sdag 20 januari\nBERGEN OP ZOOM
+LOCATION:BERGEN OP ZOOM
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jade Mintjens
+DTSTART;VALUE=DATE:20270120
+UID:2e2f889037118baa7fc2fb0c2e70cea8@brabantsewal.ics
+DESCRIPTION:Jade Mintjens\nJade Mintjens\nwoensdag 20 januari\nBERGEN OP Z
+ OOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -346,16 +324,16 @@ SUMMARY:Gròòt Berregs Diktee
 DTSTART;VALUE=DATE:20270120
 UID:3a116057ed42b5742132f86fa02c29e2@brabantsewal.ics
 DESCRIPTION:Gròòt Berregs Diktee\nGròòt Berregs Diktee\nwoensdag 20 ja
- nuari 2027\nBERGEN OP ZOOM
+ nuari\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Jade Mintjens
-DTSTART;VALUE=DATE:20270120
-UID:2e2f889037118baa7fc2fb0c2e70cea8@brabantsewal.ics
-DESCRIPTION:Jade Mintjens\nJade Mintjens\nwoensdag 20 januari 2027\nBERGEN
-  OP ZOOM
+SUMMARY:Comedy Tunes
+DTSTART;VALUE=DATE:20270121
+UID:f8797537cec97debbde1fb8ddb71eb34@brabantsewal.ics
+DESCRIPTION:Comedy Tunes\nComedy Tunes\n21 januari\, 18 februari\nBERGEN O
+ P ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -363,8 +341,25 @@ BEGIN:VEVENT
 SUMMARY:Alex Agnew
 DTSTART;VALUE=DATE:20270121
 UID:376aa6beebb72329fdcdf95d63c1e26c@brabantsewal.ics
-DESCRIPTION:Alex Agnew\nAlex Agnew\ndonderdag 21 januari 2027\nBERGEN OP Z
- OOM
+DESCRIPTION:Alex Agnew\nAlex Agnew\ndonderdag 21 januari\nBERGEN OP ZOOM
+LOCATION:BERGEN OP ZOOM
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bands van eigen bodem
+DTSTART;VALUE=DATE:20270122
+UID:fb927479bb16c365e56065bb6288ca4e@brabantsewal.ics
+DESCRIPTION:Bands van eigen bodem\nBands van eigen bodem\nvrijdag 22 janua
+ ri\nBERGEN OP ZOOM
+LOCATION:BERGEN OP ZOOM
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:René van Meurs
+DTSTART;VALUE=DATE:20270122
+UID:47a28e7ace578ae8a75110d1a7779d31@brabantsewal.ics
+DESCRIPTION:René van Meurs\nRené van Meurs\nvrijdag 22 januari\nBERGEN O
+ P ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -374,7 +369,7 @@ DTSTART;VALUE=DATE:20270123
 UID:588c4f65a2f288c0bd6993b04084aa1d@brabantsewal.ics
 DESCRIPTION:Def Americans met ‘On the Road Again’ (Johnny Cash Tribute
  )\nDef Americans met ‘On the Road Again’ (Johnny Cash Tribute)\nzaterd
- ag 23 januari 2027\nHOOGERHEIDE
+ ag 23 januari\nHOOGERHEIDE
 LOCATION:HOOGERHEIDE
 STATUS:CONFIRMED
 END:VEVENT
@@ -382,8 +377,8 @@ BEGIN:VEVENT
 SUMMARY:Vastenavendconcert
 DTSTART;VALUE=DATE:20270123
 UID:3b7dc281cac9b0ab01ac070dae332c89@brabantsewal.ics
-DESCRIPTION:Vastenavendconcert\nVastenavendconcert\nzaterdag 23 januari 20
- 27\nBERGEN OP ZOOM
+DESCRIPTION:Vastenavendconcert\nVastenavendconcert\nzaterdag 23 januari\nB
+ ERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -391,8 +386,8 @@ BEGIN:VEVENT
 SUMMARY:Physical Graffiti
 DTSTART;VALUE=DATE:20270123
 UID:0102171823b5a6ee64c883f5fc1a6472@brabantsewal.ics
-DESCRIPTION:Physical Graffiti\nPhysical Graffiti\nzaterdag 23 januari 2027
- \nBERGEN OP ZOOM
+DESCRIPTION:Physical Graffiti\nPhysical Graffiti\nzaterdag 23 januari\nBER
+ GEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -401,24 +396,24 @@ SUMMARY:GP Adrie van der Poel
 DTSTART;VALUE=DATE:20270124
 UID:76ad43e15806111fd9b5df2f2d0cd4f9@brabantsewal.ics
 DESCRIPTION:GP Adrie van der Poel\nGP Adrie van der Poel\nzondag 24 januar
- i 2027\nHOOGERHEIDE
+ i\nHOOGERHEIDE
 LOCATION:HOOGERHEIDE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Jandino
-DTSTART;VALUE=DATE:20270127
-UID:679856fa8205f399d222db6ea0deddab@brabantsewal.ics
-DESCRIPTION:Jandino\nJandino\nwoensdag 27 januari 2027\nBERGEN OP ZOOM
-LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Krabbekeswandeling
 DTSTART;VALUE=DATE:20270127
 UID:b220bb8acdedd43fce4e738b5e618fe6@brabantsewal.ics
-DESCRIPTION:Krabbekeswandeling\nKrabbekeswandeling\n27 januari 2027\, 3 fe
- bruari 2027\nBERGEN OP ZOOM
+DESCRIPTION:Krabbekeswandeling\nKrabbekeswandeling\n27 januari\, 3 februar
+ i\nBERGEN OP ZOOM
+LOCATION:BERGEN OP ZOOM
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jandino
+DTSTART;VALUE=DATE:20270127
+UID:679856fa8205f399d222db6ea0deddab@brabantsewal.ics
+DESCRIPTION:Jandino\nJandino\nwoensdag 27 januari\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -426,8 +421,8 @@ BEGIN:VEVENT
 SUMMARY:Patrick Laureij
 DTSTART;VALUE=DATE:20270129
 UID:b8ae4a73c8559e5a7e8b167933a150eb@brabantsewal.ics
-DESCRIPTION:Patrick Laureij\nPatrick Laureij\nvrijdag 29 januari 2027\nBER
- GEN OP ZOOM
+DESCRIPTION:Patrick Laureij\nPatrick Laureij\nvrijdag 29 januari\nBERGEN O
+ P ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -435,8 +430,8 @@ BEGIN:VEVENT
 SUMMARY:Proef de beleving
 DTSTART;VALUE=DATE:20270129
 UID:87e772730750064d9c3447fc89c0a1a5@brabantsewal.ics
-DESCRIPTION:Proef de beleving\nProef de beleving\n29 januari 2027\, 26 feb
- ruari 2027 en nog 9 dagen\nDINTELOORD
+DESCRIPTION:Proef de beleving\nProef de beleving\n29 januari\, 26 februari
+  en nog 9 dagen\nDINTELOORD
 LOCATION:DINTELOORD
 STATUS:CONFIRMED
 END:VEVENT
@@ -444,8 +439,8 @@ BEGIN:VEVENT
 SUMMARY:Temple Fang & Heath
 DTSTART;VALUE=DATE:20270130
 UID:32c816be6593f30c12b3ed282c3c60a5@brabantsewal.ics
-DESCRIPTION:Temple Fang & Heath\nTemple Fang & Heath\nzaterdag 30 januari 
- 2027\nBERGEN OP ZOOM
+DESCRIPTION:Temple Fang & Heath\nTemple Fang & Heath\nzaterdag 30 januari
+ \nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -454,7 +449,7 @@ SUMMARY:Carnavalsoptocht De Heen
 DTSTART;VALUE=DATE:20270131
 UID:ad5b62418d59ac9e7c08190a2fa129e8@brabantsewal.ics
 DESCRIPTION:Carnavalsoptocht De Heen\nCarnavalsoptocht De Heen\nzondag 31 
- januari 2027\nDE HEEN
+ januari\nDE HEEN
 LOCATION:DE HEEN
 STATUS:CONFIRMED
 END:VEVENT
@@ -462,8 +457,17 @@ BEGIN:VEVENT
 SUMMARY:T-Sessie
 DTSTART;VALUE=DATE:20270131
 UID:89f3553408a414fe2f4c3e9910f2ee33@brabantsewal.ics
-DESCRIPTION:T-Sessie\nT-Sessie\n31 januari 2027\, 7 maart 2027 en nog 2 da
- gen\nBERGEN OP ZOOM
+DESCRIPTION:T-Sessie\nT-Sessie\n31 januari\, 7 maart en nog 2 dagen\nBERGE
+ N OP ZOOM
+LOCATION:BERGEN OP ZOOM
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Wagetjes kijken
+DTSTART;VALUE=DATE:20270203
+UID:ffcc2f86158cebfae0a693ec31fe78bd@brabantsewal.ics
+DESCRIPTION:Wagetjes kijken\nWagetjes kijken\nwoensdag 3 februari\nBERGEN 
+ OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -472,16 +476,7 @@ SUMMARY:Mottes Ore - Publieksopname
 DTSTART;VALUE=DATE:20270203
 UID:d57cf2caaa23d765fe37a889aff0e01e@brabantsewal.ics
 DESCRIPTION:Mottes Ore - Publieksopname\nMottes Ore - Publieksopname\nwoen
- sdag 3 februari 2027\nBERGEN OP ZOOM
-LOCATION:BERGEN OP ZOOM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Wagetjes kijken
-DTSTART;VALUE=DATE:20270203
-UID:ffcc2f86158cebfae0a693ec31fe78bd@brabantsewal.ics
-DESCRIPTION:Wagetjes kijken\nWagetjes kijken\nwoensdag 3 februari 2027\nBE
- RGEN OP ZOOM
+ sdag 3 februari\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -490,7 +485,7 @@ SUMMARY:Paskal Jakobsen Solo
 DTSTART;VALUE=DATE:20270204
 UID:029f0eb89ca46b1ef852c1db5efeff37@brabantsewal.ics
 DESCRIPTION:Paskal Jakobsen Solo\nPaskal Jakobsen Solo\ndonderdag 4 februa
- ri 2027\nBERGEN OP ZOOM
+ ri\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -499,7 +494,7 @@ SUMMARY:Carnavalsintocht Bergen op Zoom
 DTSTART;VALUE=DATE:20270206
 UID:5f2bb84a7ac639b6c45de9384e628a58@brabantsewal.ics
 DESCRIPTION:Carnavalsintocht Bergen op Zoom\nCarnavalsintocht Bergen op Zo
- om\nzaterdag 6 februari 2027\nBERGEN OP ZOOM
+ om\nzaterdag 6 februari\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -508,18 +503,8 @@ SUMMARY:Carnavalsoptocht Lepelstraat
 DTSTART;VALUE=DATE:20270206
 UID:d243134f65848f3275f20b8d28ccf722@brabantsewal.ics
 DESCRIPTION:Carnavalsoptocht Lepelstraat\nCarnavalsoptocht Lepelstraat\nza
- terdag 6 februari 2027\nLEPELSTRAAT
+ terdag 6 februari\nLEPELSTRAAT
 LOCATION:LEPELSTRAAT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Carnaval / Vastenavend op de Brabantse Wal
-DTSTART;VALUE=DATE:20270206
-UID:896b521bf7a0d0af84d1044f557b00c7@brabantsewal.ics
-DESCRIPTION:Carnaval / Vastenavend op de Brabantse Wal\nCarnaval / Vastena
- vend op de Brabantse Wal\n6 februari 2027 t/m 9 februari 2027\nBERGEN OP Z
- OOM
-LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -527,8 +512,17 @@ SUMMARY:Carnavalsoptocht Halsteren
 DTSTART;VALUE=DATE:20270207
 UID:ae512fed08918ab54e493c07aa973169@brabantsewal.ics
 DESCRIPTION:Carnavalsoptocht Halsteren\nCarnavalsoptocht Halsteren\nzondag
-  7 februari 2027\nHALSTEREN
+  7 februari\nHALSTEREN
 LOCATION:HALSTEREN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Carnavalsoptocht Kruisland
+DTSTART;VALUE=DATE:20270207
+UID:dea6080c5cf3f65536747f3f0c24585e@brabantsewal.ics
+DESCRIPTION:Carnavalsoptocht Kruisland\nCarnavalsoptocht Kruisland\nzondag
+  7 februari\nKRUISLAND
+LOCATION:KRUISLAND
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -536,7 +530,7 @@ SUMMARY:Carnavalsoptocht Huijbergen
 DTSTART;VALUE=DATE:20270207
 UID:16f0695dfaddf206d60b42f04ac2ff87@brabantsewal.ics
 DESCRIPTION:Carnavalsoptocht Huijbergen\nCarnavalsoptocht Huijbergen\nzond
- ag 7 februari 2027\nHUIJBERGEN
+ ag 7 februari\nHUIJBERGEN
 LOCATION:HUIJBERGEN
 STATUS:CONFIRMED
 END:VEVENT
@@ -545,35 +539,8 @@ SUMMARY:Carnavalsoptocht Putte
 DTSTART;VALUE=DATE:20270207
 UID:dff120d61ed1466071ed7d625c19d454@brabantsewal.ics
 DESCRIPTION:Carnavalsoptocht Putte\nCarnavalsoptocht Putte\nzondag 7 febru
- ari 2027\nPUTTE
+ ari\nPUTTE
 LOCATION:PUTTE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Carnavalsoptocht Kruisland
-DTSTART;VALUE=DATE:20270207
-UID:dea6080c5cf3f65536747f3f0c24585e@brabantsewal.ics
-DESCRIPTION:Carnavalsoptocht Kruisland\nCarnavalsoptocht Kruisland\nzondag
-  7 februari 2027\nKRUISLAND
-LOCATION:KRUISLAND
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Carnavalsoptocht Dinteloord
-DTSTART;VALUE=DATE:20270208
-UID:aeb31396a1bfd0bb5e0f20770e8d6885@brabantsewal.ics
-DESCRIPTION:Carnavalsoptocht Dinteloord\nCarnavalsoptocht Dinteloord\nmaan
- dag 8 februari 2027\nDINTELOORD
-LOCATION:DINTELOORD
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:De Kindervastenavend
-DTSTART;VALUE=DATE:20270208
-UID:5428e5cc318e00420f4b57ad7ce7992f@brabantsewal.ics
-DESCRIPTION:De Kindervastenavend\nDe Kindervastenavend\nmaandag 8 februari
-  2027\nBERGEN OP ZOOM
-LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -581,7 +548,7 @@ SUMMARY:Carnavalsoptocht Woensdrecht & Hoogerheide
 DTSTART;VALUE=DATE:20270208
 UID:6f6b09f7b6f2f66c5eb35f329fb481af@brabantsewal.ics
 DESCRIPTION:Carnavalsoptocht Woensdrecht & Hoogerheide\nCarnavalsoptocht W
- oensdrecht & Hoogerheide\nmaandag 8 februari 2027\nWOENSDRECHT
+ oensdrecht & Hoogerheide\nmaandag 8 februari\nWOENSDRECHT
 LOCATION:WOENSDRECHT
 STATUS:CONFIRMED
 END:VEVENT
@@ -589,18 +556,8 @@ BEGIN:VEVENT
 SUMMARY:Dweilavond
 DTSTART;VALUE=DATE:20270208
 UID:0df68154fd3b5174b7abb7959ac2ee29@brabantsewal.ics
-DESCRIPTION:Dweilavond\nDweilavond\nmaandag 8 februari 2027\nBERGEN OP ZOO
- M
+DESCRIPTION:Dweilavond\nDweilavond\nmaandag 8 februari\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Carnavalsoptocht Woensdrecht & Hoogerheide
-DTSTART;VALUE=DATE:20270208
-UID:6f6b09f7b6f2f66c5eb35f329fb481af@brabantsewal.ics
-DESCRIPTION:Carnavalsoptocht Woensdrecht & Hoogerheide\nCarnavalsoptocht W
- oensdrecht & Hoogerheide\nmaandag 8 februari 2027\nWOENSDRECHT
-LOCATION:WOENSDRECHT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -608,7 +565,7 @@ SUMMARY:Carnavalsoptocht Dinteloord
 DTSTART;VALUE=DATE:20270208
 UID:aeb31396a1bfd0bb5e0f20770e8d6885@brabantsewal.ics
 DESCRIPTION:Carnavalsoptocht Dinteloord\nCarnavalsoptocht Dinteloord\nmaan
- dag 8 februari 2027\nDINTELOORD
+ dag 8 februari\nDINTELOORD
 LOCATION:DINTELOORD
 STATUS:CONFIRMED
 END:VEVENT
@@ -617,25 +574,7 @@ SUMMARY:De Kindervastenavend
 DTSTART;VALUE=DATE:20270208
 UID:5428e5cc318e00420f4b57ad7ce7992f@brabantsewal.ics
 DESCRIPTION:De Kindervastenavend\nDe Kindervastenavend\nmaandag 8 februari
-  2027\nBERGEN OP ZOOM
-LOCATION:BERGEN OP ZOOM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Carnavalsoptocht Steenbergen
-DTSTART;VALUE=DATE:20270209
-UID:195eed9d887d744b80f00b071b003456@brabantsewal.ics
-DESCRIPTION:Carnavalsoptocht Steenbergen\nCarnavalsoptocht Steenbergen\ndi
- nsdag 9 februari 2027\nSTEENBERGEN NB
-LOCATION:STEENBERGEN NB
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Carnavalsoptocht Bergen op Zoom
-DTSTART;VALUE=DATE:20270209
-UID:d69691dd7d21c85d85bf6cbb11a8d4a1@brabantsewal.ics
-DESCRIPTION:Carnavalsoptocht Bergen op Zoom\nCarnavalsoptocht Bergen op Zo
- om\ndinsdag 9 februari 2027\nBERGEN OP ZOOM
+ \nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -644,7 +583,7 @@ SUMMARY:Carnavalsoptocht Ossendrecht
 DTSTART;VALUE=DATE:20270209
 UID:fb20a9dc65a711bfb8a470175dbdb387@brabantsewal.ics
 DESCRIPTION:Carnavalsoptocht Ossendrecht\nCarnavalsoptocht Ossendrecht\ndi
- nsdag 9 februari 2027\nOSSENDRECHT
+ nsdag 9 februari\nOSSENDRECHT
 LOCATION:OSSENDRECHT
 STATUS:CONFIRMED
 END:VEVENT
@@ -653,16 +592,34 @@ SUMMARY:Carnavalsoptocht Nieuw-Vossemeer
 DTSTART;VALUE=DATE:20270209
 UID:8a39e6aa96e056823698ad8165af6ab9@brabantsewal.ics
 DESCRIPTION:Carnavalsoptocht Nieuw-Vossemeer\nCarnavalsoptocht Nieuw-Vosse
- meer\ndinsdag 9 februari 2027\nNIEUW-VOSSEMEER
+ meer\ndinsdag 9 februari\nNIEUW-VOSSEMEER
 LOCATION:NIEUW-VOSSEMEER
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Carnavalsoptocht Bergen op Zoom
+DTSTART;VALUE=DATE:20270209
+UID:d69691dd7d21c85d85bf6cbb11a8d4a1@brabantsewal.ics
+DESCRIPTION:Carnavalsoptocht Bergen op Zoom\nCarnavalsoptocht Bergen op Zo
+ om\ndinsdag 9 februari\nBERGEN OP ZOOM
+LOCATION:BERGEN OP ZOOM
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Carnavalsoptocht Steenbergen
+DTSTART;VALUE=DATE:20270209
+UID:195eed9d887d744b80f00b071b003456@brabantsewal.ics
+DESCRIPTION:Carnavalsoptocht Steenbergen\nCarnavalsoptocht Steenbergen\ndi
+ nsdag 9 februari\nSTEENBERGEN NB
+LOCATION:STEENBERGEN NB
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Bouke Rocks Elvis
 DTSTART;VALUE=DATE:20270212
 UID:361314a4fa4b4fe803bb09dbf2bdb268@brabantsewal.ics
-DESCRIPTION:Bouke Rocks Elvis\nBouke Rocks Elvis\nvrijdag 12 februari 2027
- \nBERGEN OP ZOOM
+DESCRIPTION:Bouke Rocks Elvis\nBouke Rocks Elvis\nvrijdag 12 februari\nBER
+ GEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -670,7 +627,7 @@ BEGIN:VEVENT
 SUMMARY:Kijkdag
 DTSTART;VALUE=DATE:20270214
 UID:aedc17a3362a3f9fe15841495b42a9b5@brabantsewal.ics
-DESCRIPTION:Kijkdag\nKijkdag\nzondag 14 februari 2027\nBERGEN OP ZOOM
+DESCRIPTION:Kijkdag\nKijkdag\nzondag 14 februari\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -678,8 +635,8 @@ BEGIN:VEVENT
 SUMMARY:Panama Pictures
 DTSTART;VALUE=DATE:20270217
 UID:bec74d1075f39f597d4f071445184c9d@brabantsewal.ics
-DESCRIPTION:Panama Pictures\nPanama Pictures\nwoensdag 17 februari 2027\nB
- ERGEN OP ZOOM
+DESCRIPTION:Panama Pictures\nPanama Pictures\nwoensdag 17 februari\nBERGEN
+  OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -687,8 +644,8 @@ BEGIN:VEVENT
 SUMMARY:Bettina Holwerda
 DTSTART;VALUE=DATE:20270218
 UID:17f928bb8a9b1ed675e9cae60d038f89@brabantsewal.ics
-DESCRIPTION:Bettina Holwerda\nBettina Holwerda\ndonderdag 18 februari 2027
- \nBERGEN OP ZOOM
+DESCRIPTION:Bettina Holwerda\nBettina Holwerda\ndonderdag 18 februari\nBER
+ GEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -697,16 +654,7 @@ SUMMARY:TopPop Yeah! The Party
 DTSTART;VALUE=DATE:20270219
 UID:7547537467131987e1f0b54540309e4e@brabantsewal.ics
 DESCRIPTION:TopPop Yeah! The Party\nTopPop Yeah! The Party\nvrijdag 19 feb
- ruari 2027\nBERGEN OP ZOOM
-LOCATION:BERGEN OP ZOOM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Beach Boys' Best
-DTSTART;VALUE=DATE:20270220
-UID:84c084248cd48914fbaa8bca7f4918ec@brabantsewal.ics
-DESCRIPTION:Beach Boys' Best\nBeach Boys' Best\nzaterdag 20 februari 2027
- \nBERGEN OP ZOOM
+ ruari\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -714,8 +662,16 @@ BEGIN:VEVENT
 SUMMARY:Mooi Wark
 DTSTART;VALUE=DATE:20270220
 UID:4ac288805766050412bf67684587047c@brabantsewal.ics
-DESCRIPTION:Mooi Wark\nMooi Wark\nzaterdag 20 februari 2027\nBERGEN OP ZOO
- M
+DESCRIPTION:Mooi Wark\nMooi Wark\nzaterdag 20 februari\nBERGEN OP ZOOM
+LOCATION:BERGEN OP ZOOM
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Beach Boys' Best
+DTSTART;VALUE=DATE:20270220
+UID:84c084248cd48914fbaa8bca7f4918ec@brabantsewal.ics
+DESCRIPTION:Beach Boys' Best\nBeach Boys' Best\nzaterdag 20 februari\nBERG
+ EN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -724,7 +680,7 @@ SUMMARY:The Wieners met ‘Happy Days’
 DTSTART;VALUE=DATE:20270220
 UID:bd27411fa810f76250831cfc8a1c6220@brabantsewal.ics
 DESCRIPTION:The Wieners met ‘Happy Days’\nThe Wieners met ‘Happy Day
- s’\nzaterdag 20 februari 2027\nHOOGERHEIDE
+ s’\nzaterdag 20 februari\nHOOGERHEIDE
 LOCATION:HOOGERHEIDE
 STATUS:CONFIRMED
 END:VEVENT
@@ -733,7 +689,7 @@ SUMMARY:Familie Mattheüs met Edwin Rutten
 DTSTART;VALUE=DATE:20270221
 UID:4bb7049b0838f01ddaba1445e3ca1115@brabantsewal.ics
 DESCRIPTION:Familie Mattheüs met Edwin Rutten\nFamilie Mattheüs met Edwi
- n Rutten\nzondag 21 februari 2027\nBERGEN OP ZOOM
+ n Rutten\nzondag 21 februari\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -741,8 +697,8 @@ BEGIN:VEVENT
 SUMMARY:Quiz'M Muziekquiz
 DTSTART;VALUE=DATE:20270221
 UID:237af75678cacde9aee06489077aba26@brabantsewal.ics
-DESCRIPTION:Quiz'M Muziekquiz\nQuiz'M Muziekquiz\n21 februari 2027\, 4 apr
- il 2027 en 16 mei 2027\nBERGEN OP ZOOM
+DESCRIPTION:Quiz'M Muziekquiz\nQuiz'M Muziekquiz\n21 februari\, 4 april en
+  16 mei\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -751,7 +707,7 @@ SUMMARY:Rosie Stuart + FIEP
 DTSTART;VALUE=DATE:20270225
 UID:b04201799e9b74c944ab6a85870a59cb@brabantsewal.ics
 DESCRIPTION:Rosie Stuart + FIEP\nRosie Stuart + FIEP\ndonderdag 25 februar
- i 2027\nBERGEN OP ZOOM
+ i\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -759,8 +715,8 @@ BEGIN:VEVENT
 SUMMARY:Evi Hanssen
 DTSTART;VALUE=DATE:20270225
 UID:b1d77a91c064b797fa19db855b74f7a9@brabantsewal.ics
-DESCRIPTION:Evi Hanssen\nEvi Hanssen\ndonderdag 25 februari 2027\nBERGEN O
- P ZOOM
+DESCRIPTION:Evi Hanssen\nEvi Hanssen\ndonderdag 25 februari\nBERGEN OP ZOO
+ M
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -769,7 +725,7 @@ SUMMARY:De Bevers Zijn er Bijna
 DTSTART;VALUE=DATE:20270226
 UID:87542e68dd027bfae7106ab14fb298f4@brabantsewal.ics
 DESCRIPTION:De Bevers Zijn er Bijna\nDe Bevers Zijn er Bijna\nvrijdag 26 f
- ebruari 2027\nBERGEN OP ZOOM
+ ebruari\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -777,7 +733,7 @@ BEGIN:VEVENT
 SUMMARY:Dyde
 DTSTART;VALUE=DATE:20270226
 UID:e57657fe422e0e7983822165a3466952@brabantsewal.ics
-DESCRIPTION:Dyde\nDyde\nvrijdag 26 februari 2027\nBERGEN OP ZOOM
+DESCRIPTION:Dyde\nDyde\nvrijdag 26 februari\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -786,7 +742,7 @@ SUMMARY:Daredevils: Zing Nederlands Met Me
 DTSTART;VALUE=DATE:20270227
 UID:5c740aeff2a74feee478c5437361b432@brabantsewal.ics
 DESCRIPTION:Daredevils: Zing Nederlands Met Me\nDaredevils: Zing Nederland
- s Met Me\nzaterdag 27 februari 2027\nBERGEN OP ZOOM
+ s Met Me\nzaterdag 27 februari\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -795,7 +751,7 @@ SUMMARY:Faulty Towers The Dining Experience
 DTSTART;VALUE=DATE:20270227
 UID:72bb6b14c7c7795cfb918d4c5d2f674f@brabantsewal.ics
 DESCRIPTION:Faulty Towers The Dining Experience\nFaulty Towers The Dining 
- Experience\nzaterdag 27 februari 2027\nBERGEN OP ZOOM
+ Experience\nzaterdag 27 februari\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -803,8 +759,8 @@ BEGIN:VEVENT
 SUMMARY:Boeing Boeing
 DTSTART;VALUE=DATE:20270228
 UID:1616d0fe67febd294e79dc483f512bc5@brabantsewal.ics
-DESCRIPTION:Boeing Boeing\nBoeing Boeing\nzondag 28 februari 2027\nBERGEN 
- OP ZOOM
+DESCRIPTION:Boeing Boeing\nBoeing Boeing\nzondag 28 februari\nBERGEN OP ZO
+ OM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -812,16 +768,7 @@ BEGIN:VEVENT
 SUMMARY:Mist
 DTSTART;VALUE=DATE:20270303
 UID:190a226651692456e96b1bf3ab4a085f@brabantsewal.ics
-DESCRIPTION:Mist\nMist\nwoensdag 3 maart 2027\nBERGEN OP ZOOM
-LOCATION:BERGEN OP ZOOM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Fred van Leer
-DTSTART;VALUE=DATE:20270304
-UID:4268f5b3cf60f181fc09f76d2b698dc3@brabantsewal.ics
-DESCRIPTION:Fred van Leer\nFred van Leer\ndonderdag 4 maart 2027\nBERGEN O
- P ZOOM
+DESCRIPTION:Mist\nMist\nwoensdag 3 maart\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -829,8 +776,17 @@ BEGIN:VEVENT
 SUMMARY:Kees van Amstel
 DTSTART;VALUE=DATE:20270304
 UID:964627a01c44e4da7ac50c33ac9f9462@brabantsewal.ics
-DESCRIPTION:Kees van Amstel\nKees van Amstel\ndonderdag 4 maart 2027\nBERG
- EN OP ZOOM
+DESCRIPTION:Kees van Amstel\nKees van Amstel\ndonderdag 4 maart\nBERGEN OP
+  ZOOM
+LOCATION:BERGEN OP ZOOM
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Kees van Amstel
+DTSTART;VALUE=DATE:20270304
+UID:964627a01c44e4da7ac50c33ac9f9462@brabantsewal.ics
+DESCRIPTION:Kees van Amstel\nKees van Amstel\ndonderdag 4 maart\nBERGEN OP
+  ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -838,7 +794,7 @@ BEGIN:VEVENT
 SUMMARY:Dana Winner
 DTSTART;VALUE=DATE:20270305
 UID:124baa538d02535c5fc8b7b05d399a06@brabantsewal.ics
-DESCRIPTION:Dana Winner\nDana Winner\nvrijdag 5 maart 2027\nBERGEN OP ZOOM
+DESCRIPTION:Dana Winner\nDana Winner\nvrijdag 5 maart\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -846,7 +802,7 @@ BEGIN:VEVENT
 SUMMARY:Piña
 DTSTART;VALUE=DATE:20270305
 UID:541d0958b6345342c010bd7559714542@brabantsewal.ics
-DESCRIPTION:Piña\nPiña\nvrijdag 5 maart 2027\nBERGEN OP ZOOM
+DESCRIPTION:Piña\nPiña\nvrijdag 5 maart\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -855,7 +811,7 @@ SUMMARY:Mannen van Naam met ‘Terug naar Ierland’
 DTSTART;VALUE=DATE:20270306
 UID:fa6a51170fa9ce569fd8af5b456f4bb5@brabantsewal.ics
 DESCRIPTION:Mannen van Naam met ‘Terug naar Ierland’\nMannen van Naam 
- met ‘Terug naar Ierland’\nzaterdag 6 maart 2027\nHOOGERHEIDE
+ met ‘Terug naar Ierland’\nzaterdag 6 maart\nHOOGERHEIDE
 LOCATION:HOOGERHEIDE
 STATUS:CONFIRMED
 END:VEVENT
@@ -863,7 +819,7 @@ BEGIN:VEVENT
 SUMMARY:90's NOW
 DTSTART;VALUE=DATE:20270306
 UID:d8c730b9e8c3a8cda035f48fe2e0e1b2@brabantsewal.ics
-DESCRIPTION:90's NOW\n90's NOW\nzaterdag 6 maart 2027\nBERGEN OP ZOOM
+DESCRIPTION:90's NOW\n90's NOW\nzaterdag 6 maart\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -871,8 +827,8 @@ BEGIN:VEVENT
 SUMMARY:Ronde van Woensdrecht
 DTSTART;VALUE=DATE:20270307
 UID:90e38f3361456107c7241b171ed1a6c4@brabantsewal.ics
-DESCRIPTION:Ronde van Woensdrecht\nRonde van Woensdrecht\nzondag 7 maart 2
- 027\nWOENSDRECHT
+DESCRIPTION:Ronde van Woensdrecht\nRonde van Woensdrecht\nzondag 7 maart\n
+ WOENSDRECHT
 LOCATION:WOENSDRECHT
 STATUS:CONFIRMED
 END:VEVENT
@@ -880,8 +836,7 @@ BEGIN:VEVENT
 SUMMARY:Loïs Lane
 DTSTART;VALUE=DATE:20270311
 UID:3501b99140d34a5facfa43ce3d3a6eff@brabantsewal.ics
-DESCRIPTION:Loïs Lane\nLoïs Lane\ndonderdag 11 maart 2027\nBERGEN OP ZOO
- M
+DESCRIPTION:Loïs Lane\nLoïs Lane\ndonderdag 11 maart\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -889,43 +844,8 @@ BEGIN:VEVENT
 SUMMARY:Temple of Rock
 DTSTART;VALUE=DATE:20270312
 UID:0844a383ea5b51597ea432c25604a75c@brabantsewal.ics
-DESCRIPTION:Temple of Rock\nTemple of Rock\nvrijdag 12 maart 2027\nBERGEN 
- OP ZOOM
-LOCATION:BERGEN OP ZOOM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Voorjaarskermis Bergen op Zoom
-DTSTART;VALUE=DATE:20270319
-UID:95f6c0552f7c063fbd82d8e70a816673@brabantsewal.ics
-DESCRIPTION:Voorjaarskermis Bergen op Zoom\nVoorjaarskermis Bergen op Zoom
- \n19 maart 2027 t/m 29 maart 2027\nBERGEN OP ZOOM
-LOCATION:BERGEN OP ZOOM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Stoffenmarkt
-DTSTART;VALUE=DATE:20270320
-UID:204bcba9534b5c6cf6f57adfc214cb18@brabantsewal.ics
-DESCRIPTION:Stoffenmarkt\nStoffenmarkt\n20 maart 2027\, 25 september 2027
- \nBERGEN OP ZOOM
-LOCATION:BERGEN OP ZOOM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:VroegZat
-DTSTART;VALUE=DATE:20270320
-UID:82d8e9a44a2318e1aae6e6ffb8b8aa33@brabantsewal.ics
-DESCRIPTION:VroegZat\nVroegZat\nzaterdag 20 maart 2027\nBERGEN OP ZOOM
-LOCATION:BERGEN OP ZOOM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Gertrudistocht
-DTSTART;VALUE=DATE:20270320
-UID:a27fb836021d9772f833f4868ff24b30@brabantsewal.ics
-DESCRIPTION:Gertrudistocht\nGertrudistocht\nzaterdag 20 maart 2027\nBERGEN
-  OP ZOOM
+DESCRIPTION:Temple of Rock\nTemple of Rock\nvrijdag 12 maart\nBERGEN OP ZO
+ OM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -934,17 +854,42 @@ SUMMARY:Ad Grooten & De Grote Broers met ‘Ellen Lacht’
 DTSTART;VALUE=DATE:20270320
 UID:facd751deb66c1503d44dce9f3be39af@brabantsewal.ics
 DESCRIPTION:Ad Grooten & De Grote Broers met ‘Ellen Lacht’\nAd Grooten
-  & De Grote Broers met ‘Ellen Lacht’\nzaterdag 20 maart 2027\nHOOGERHE
- IDE
+  & De Grote Broers met ‘Ellen Lacht’\nzaterdag 20 maart\nHOOGERHEIDE
 LOCATION:HOOGERHEIDE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Stoffenmarkt
+DTSTART;VALUE=DATE:20270320
+UID:204bcba9534b5c6cf6f57adfc214cb18@brabantsewal.ics
+DESCRIPTION:Stoffenmarkt\nStoffenmarkt\n20 maart\, 25 september\nBERGEN OP
+  ZOOM
+LOCATION:BERGEN OP ZOOM
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:VroegZat
+DTSTART;VALUE=DATE:20270320
+UID:82d8e9a44a2318e1aae6e6ffb8b8aa33@brabantsewal.ics
+DESCRIPTION:VroegZat\nVroegZat\nzaterdag 20 maart\nBERGEN OP ZOOM
+LOCATION:BERGEN OP ZOOM
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Gertrudistocht
+DTSTART;VALUE=DATE:20270320
+UID:a27fb836021d9772f833f4868ff24b30@brabantsewal.ics
+DESCRIPTION:Gertrudistocht\nGertrudistocht\nzaterdag 20 maart\nBERGEN OP Z
+ OOM
+LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Baby Reindeer
 DTSTART;VALUE=DATE:20270324
 UID:d34b1b39225d3598952728569fb805c7@brabantsewal.ics
-DESCRIPTION:Baby Reindeer\nBaby Reindeer\nwoensdag 24 maart 2027\nBERGEN O
- P ZOOM
+DESCRIPTION:Baby Reindeer\nBaby Reindeer\nwoensdag 24 maart\nBERGEN OP ZOO
+ M
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -952,8 +897,7 @@ BEGIN:VEVENT
 SUMMARY:Iris Rulkens
 DTSTART;VALUE=DATE:20270325
 UID:dc8d2d12e7521155d2abeb52f1492515@brabantsewal.ics
-DESCRIPTION:Iris Rulkens\nIris Rulkens\ndonderdag 25 maart 2027\nBERGEN OP
-  ZOOM
+DESCRIPTION:Iris Rulkens\nIris Rulkens\ndonderdag 25 maart\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -962,7 +906,7 @@ SUMMARY:Fashion\, Lifestyle & Living Event
 DTSTART;VALUE=DATE:20270327
 UID:31d36562ef480854ddf999ee3262efab@brabantsewal.ics
 DESCRIPTION:Fashion\, Lifestyle & Living Event\nFashion\, Lifestyle & Livi
- ng Event\nzaterdag 27 maart 2027\nBERGEN OP ZOOM
+ ng Event\nzaterdag 27 maart\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -970,8 +914,8 @@ BEGIN:VEVENT
 SUMMARY:Bettie Serveert
 DTSTART;VALUE=DATE:20270327
 UID:7ccd00edd4f5cd7c6b49f1983b35c551@brabantsewal.ics
-DESCRIPTION:Bettie Serveert\nBettie Serveert\nzaterdag 27 maart 2027\nBERG
- EN OP ZOOM
+DESCRIPTION:Bettie Serveert\nBettie Serveert\nzaterdag 27 maart\nBERGEN OP
+  ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -980,7 +924,7 @@ SUMMARY:Francis van Broekhuizen
 DTSTART;VALUE=DATE:20270327
 UID:423c41a8604d83bd30648c4d130908f3@brabantsewal.ics
 DESCRIPTION:Francis van Broekhuizen\nFrancis van Broekhuizen\nzaterdag 27 
- maart 2027\nBERGEN OP ZOOM
+ maart\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -988,7 +932,7 @@ BEGIN:VEVENT
 SUMMARY:Ronde van Putte
 DTSTART;VALUE=DATE:20270328
 UID:850f84cf8605e243ad70621f0fdc53bd@brabantsewal.ics
-DESCRIPTION:Ronde van Putte\nRonde van Putte\nzondag 28 maart 2027\nPUTTE
+DESCRIPTION:Ronde van Putte\nRonde van Putte\nzondag 28 maart\nPUTTE
 LOCATION:PUTTE
 STATUS:CONFIRMED
 END:VEVENT
@@ -996,8 +940,7 @@ BEGIN:VEVENT
 SUMMARY:Jay Francis
 DTSTART;VALUE=DATE:20270330
 UID:329cbb8068ac4804faba78167245f92e@brabantsewal.ics
-DESCRIPTION:Jay Francis\nJay Francis\ndinsdag 30 maart 2027\nBERGEN OP ZOO
- M
+DESCRIPTION:Jay Francis\nJay Francis\ndinsdag 30 maart\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -1005,8 +948,8 @@ BEGIN:VEVENT
 SUMMARY:Conny Janssen Danst
 DTSTART;VALUE=DATE:20270331
 UID:dcd349f365b5554d8413e5c7c7274f88@brabantsewal.ics
-DESCRIPTION:Conny Janssen Danst\nConny Janssen Danst\nwoensdag 31 maart 20
- 27\nBERGEN OP ZOOM
+DESCRIPTION:Conny Janssen Danst\nConny Janssen Danst\nwoensdag 31 maart\nB
+ ERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -1014,8 +957,8 @@ BEGIN:VEVENT
 SUMMARY:Gimme! Gimme! Gimme!
 DTSTART;VALUE=DATE:20270401
 UID:856c0081fcd704e8a7b141441fefb976@brabantsewal.ics
-DESCRIPTION:Gimme! Gimme! Gimme!\nGimme! Gimme! Gimme!\ndonderdag 1 april 
- 2027\nBERGEN OP ZOOM
+DESCRIPTION:Gimme! Gimme! Gimme!\nGimme! Gimme! Gimme!\ndonderdag 1 april
+ \nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -1023,17 +966,8 @@ BEGIN:VEVENT
 SUMMARY:Bastiaan Ragas
 DTSTART;VALUE=DATE:20270401
 UID:4e885d65d8166626ce8c45ef9f317c94@brabantsewal.ics
-DESCRIPTION:Bastiaan Ragas\nBastiaan Ragas\ndonderdag 1 april 2027\nBERGEN
-  OP ZOOM
-LOCATION:BERGEN OP ZOOM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bergse Blues Route
-DTSTART;VALUE=DATE:20270402
-UID:773eb11182b5b76a7fa900f65c534a63@brabantsewal.ics
-DESCRIPTION:Bergse Blues Route\nBergse Blues Route\nvrijdag 2 april 2027\n
- BERGEN OP ZOOM
+DESCRIPTION:Bastiaan Ragas\nBastiaan Ragas\ndonderdag 1 april\nBERGEN OP Z
+ OOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -1041,7 +975,16 @@ BEGIN:VEVENT
 SUMMARY:Nienke Plas
 DTSTART;VALUE=DATE:20270402
 UID:318fb80c62b918fe6677c7a4f75b936a@brabantsewal.ics
-DESCRIPTION:Nienke Plas\nNienke Plas\nvrijdag 2 april 2027\nBERGEN OP ZOOM
+DESCRIPTION:Nienke Plas\nNienke Plas\nvrijdag 2 april\nBERGEN OP ZOOM
+LOCATION:BERGEN OP ZOOM
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bergse Blues Route
+DTSTART;VALUE=DATE:20270402
+UID:773eb11182b5b76a7fa900f65c534a63@brabantsewal.ics
+DESCRIPTION:Bergse Blues Route\nBergse Blues Route\nvrijdag 2 april\nBERGE
+ N OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -1049,8 +992,8 @@ BEGIN:VEVENT
 SUMMARY:Modder + Lintworm
 DTSTART;VALUE=DATE:20270403
 UID:1f2d874123f1a8fb5459e15d114b545e@brabantsewal.ics
-DESCRIPTION:Modder + Lintworm\nModder + Lintworm\nzaterdag 3 april 2027\nB
- ERGEN OP ZOOM
+DESCRIPTION:Modder + Lintworm\nModder + Lintworm\nzaterdag 3 april\nBERGEN
+  OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -1059,25 +1002,25 @@ SUMMARY:Golden Earring Tribute Band: The Naked Truth
 DTSTART;VALUE=DATE:20270403
 UID:877d0fcda94ae240792dd71d39d4cfb3@brabantsewal.ics
 DESCRIPTION:Golden Earring Tribute Band: The Naked Truth\nGolden Earring T
- ribute Band: The Naked Truth\nzaterdag 3 april 2027\nHOOGERHEIDE
+ ribute Band: The Naked Truth\nzaterdag 3 april\nHOOGERHEIDE
 LOCATION:HOOGERHEIDE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:De Kluizelaar (2+)
-DTSTART;VALUE=DATE:20270404
-UID:80dcce5a92ef3da7bba2a195ae49579f@brabantsewal.ics
-DESCRIPTION:De Kluizelaar (2+)\nDe Kluizelaar (2+)\nzondag 4 april 2027\nB
- ERGEN OP ZOOM
-LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Meezingspektakel
 DTSTART;VALUE=DATE:20270404
 UID:c757de1202759498535e44de2ae352c3@brabantsewal.ics
-DESCRIPTION:Meezingspektakel\nMeezingspektakel\nzondag 4 april 2027\nBERGE
- N OP ZOOM
+DESCRIPTION:Meezingspektakel\nMeezingspektakel\nzondag 4 april\nBERGEN OP 
+ ZOOM
+LOCATION:BERGEN OP ZOOM
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:De Kluizelaar (2+)
+DTSTART;VALUE=DATE:20270404
+UID:80dcce5a92ef3da7bba2a195ae49579f@brabantsewal.ics
+DESCRIPTION:De Kluizelaar (2+)\nDe Kluizelaar (2+)\nzondag 4 april\nBERGEN
+  OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -1085,8 +1028,8 @@ BEGIN:VEVENT
 SUMMARY:Ronde van Huijbergen
 DTSTART;VALUE=DATE:20270404
 UID:68eb0b4878150767002b7b2aff503979@brabantsewal.ics
-DESCRIPTION:Ronde van Huijbergen\nRonde van Huijbergen\nzondag 4 april 202
- 7\nHUIJBERGEN
+DESCRIPTION:Ronde van Huijbergen\nRonde van Huijbergen\nzondag 4 april\nHU
+ IJBERGEN
 LOCATION:HUIJBERGEN
 STATUS:CONFIRMED
 END:VEVENT
@@ -1094,8 +1037,8 @@ BEGIN:VEVENT
 SUMMARY:Lieven Scheire
 DTSTART;VALUE=DATE:20270406
 UID:c981d461182b3c5ddf528d96d91f98d1@brabantsewal.ics
-DESCRIPTION:Lieven Scheire\nLieven Scheire\ndinsdag 6 april 2027\nBERGEN O
- P ZOOM
+DESCRIPTION:Lieven Scheire\nLieven Scheire\ndinsdag 6 april\nBERGEN OP ZOO
+ M
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -1103,8 +1046,8 @@ BEGIN:VEVENT
 SUMMARY:De Warme Winkel
 DTSTART;VALUE=DATE:20270407
 UID:a19ba995dc1df3f4aa61cac59d4f5844@brabantsewal.ics
-DESCRIPTION:De Warme Winkel\nDe Warme Winkel\nwoensdag 7 april 2027\nBERGE
- N OP ZOOM
+DESCRIPTION:De Warme Winkel\nDe Warme Winkel\nwoensdag 7 april\nBERGEN OP 
+ ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -1113,16 +1056,7 @@ SUMMARY:Manfred Mann's Earth Band
 DTSTART;VALUE=DATE:20270408
 UID:3bd47a3d93f9b950949aa01799331f7a@brabantsewal.ics
 DESCRIPTION:Manfred Mann's Earth Band\nManfred Mann's Earth Band\ndonderda
- g 8 april 2027\nBERGEN OP ZOOM
-LOCATION:BERGEN OP ZOOM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Sunshine Boys
-DTSTART;VALUE=DATE:20270408
-UID:087d5cb219897a54019227253312341d@brabantsewal.ics
-DESCRIPTION:The Sunshine Boys\nThe Sunshine Boys\n8 april 2027 en 9 april 
- 2027\nBERGEN OP ZOOM
+ g 8 april\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -1130,8 +1064,16 @@ BEGIN:VEVENT
 SUMMARY:Temple of Wave
 DTSTART;VALUE=DATE:20270409
 UID:e9261d07bd967ef57a9204569866f739@brabantsewal.ics
-DESCRIPTION:Temple of Wave\nTemple of Wave\nvrijdag 9 april 2027\nBERGEN O
- P ZOOM
+DESCRIPTION:Temple of Wave\nTemple of Wave\nvrijdag 9 april\nBERGEN OP ZOO
+ M
+LOCATION:BERGEN OP ZOOM
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Imitator
+DTSTART;VALUE=DATE:20270410
+UID:afa4ccc5868e988ab7aa27c450badddd@brabantsewal.ics
+DESCRIPTION:The Imitator\nThe Imitator\nzaterdag 10 april\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -1140,16 +1082,7 @@ SUMMARY:The Elvis Concert 2027
 DTSTART;VALUE=DATE:20270410
 UID:4c90fad23b39d296c488d21665dbfcd4@brabantsewal.ics
 DESCRIPTION:The Elvis Concert 2027\nThe Elvis Concert 2027\nzaterdag 10 ap
- ril 2027\nBERGEN OP ZOOM
-LOCATION:BERGEN OP ZOOM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Imitator
-DTSTART;VALUE=DATE:20270410
-UID:afa4ccc5868e988ab7aa27c450badddd@brabantsewal.ics
-DESCRIPTION:The Imitator\nThe Imitator\nzaterdag 10 april 2027\nBERGEN OP 
- ZOOM
+ ril\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -1158,7 +1091,7 @@ SUMMARY:Nederlands Blazers Ensemble
 DTSTART;VALUE=DATE:20270411
 UID:bca9d29c37557e39bfec36a2922cfda8@brabantsewal.ics
 DESCRIPTION:Nederlands Blazers Ensemble\nNederlands Blazers Ensemble\nzond
- ag 11 april 2027\nBERGEN OP ZOOM
+ ag 11 april\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -1167,7 +1100,7 @@ SUMMARY:Het uur van de waarheid
 DTSTART;VALUE=DATE:20270415
 UID:0d53d2d1b4709a9952338768e2eb5fd0@brabantsewal.ics
 DESCRIPTION:Het uur van de waarheid\nHet uur van de waarheid\ndonderdag 15
-  april 2027\nBERGEN OP ZOOM
+  april\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -1175,17 +1108,7 @@ BEGIN:VEVENT
 SUMMARY:Tim Hartog
 DTSTART;VALUE=DATE:20270415
 UID:45e4fdbcceba4d3e25a22ba499b7668e@brabantsewal.ics
-DESCRIPTION:Tim Hartog\nTim Hartog\ndonderdag 15 april 2027\nBERGEN OP ZOO
- M
-LOCATION:BERGEN OP ZOOM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:80's Verantwoord
-DTSTART;VALUE=DATE:20270416
-UID:624f4a189f2148384eb47b227dcf0b96@brabantsewal.ics
-DESCRIPTION:80's Verantwoord\n80's Verantwoord\nvrijdag 16 april 2027\nBER
- GEN OP ZOOM
+DESCRIPTION:Tim Hartog\nTim Hartog\ndonderdag 15 april\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -1194,24 +1117,16 @@ SUMMARY:Anneke van Giersbergen
 DTSTART;VALUE=DATE:20270416
 UID:e0b95bcefa6c2774e2b4bda892d1fc3e@brabantsewal.ics
 DESCRIPTION:Anneke van Giersbergen\nAnneke van Giersbergen\nvrijdag 16 apr
- il 2027\nBERGEN OP ZOOM
+ il\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Blackbird
-DTSTART;VALUE=DATE:20270417
-UID:7b2ebd12da1e962f6e8691b7a8e9be7a@brabantsewal.ics
-DESCRIPTION:Blackbird\nBlackbird\nzaterdag 17 april 2027\nBERGEN OP ZOOM
-LOCATION:BERGEN OP ZOOM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Weekend van het Verdedigingserfgoed
-DTSTART;VALUE=DATE:20270417
-UID:f67f3062d218ef9a810d5084fed056a3@brabantsewal.ics
-DESCRIPTION:Weekend van het Verdedigingserfgoed\nWeekend van het Verdedigi
- ngserfgoed\n17 april 2027 en 18 april 2027\nBERGEN OP ZOOM
+SUMMARY:80's Verantwoord
+DTSTART;VALUE=DATE:20270416
+UID:624f4a189f2148384eb47b227dcf0b96@brabantsewal.ics
+DESCRIPTION:80's Verantwoord\n80's Verantwoord\nvrijdag 16 april\nBERGEN O
+ P ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -1219,8 +1134,16 @@ BEGIN:VEVENT
 SUMMARY:Record Store Day
 DTSTART;VALUE=DATE:20270417
 UID:7be3142f2841e8386e3d85aeef605d46@brabantsewal.ics
-DESCRIPTION:Record Store Day\nRecord Store Day\nzaterdag 17 april 2027\nBE
- RGEN OP ZOOM
+DESCRIPTION:Record Store Day\nRecord Store Day\nzaterdag 17 april\nBERGEN 
+ OP ZOOM
+LOCATION:BERGEN OP ZOOM
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Nora
+DTSTART;VALUE=DATE:20270417
+UID:702758495cef0d43d6a458cb71cbc09d@brabantsewal.ics
+DESCRIPTION:Nora\nNora\nzaterdag 17 april\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -1229,15 +1152,15 @@ SUMMARY:Ogham met ‘Back on the Road’
 DTSTART;VALUE=DATE:20270417
 UID:311671f8c976abcc037a7c1ca9f0e442@brabantsewal.ics
 DESCRIPTION:Ogham met ‘Back on the Road’\nOgham met ‘Back on the Roa
- d’\nzaterdag 17 april 2027\nHOOGERHEIDE
+ d’\nzaterdag 17 april\nHOOGERHEIDE
 LOCATION:HOOGERHEIDE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Nora
+SUMMARY:Blackbird
 DTSTART;VALUE=DATE:20270417
-UID:702758495cef0d43d6a458cb71cbc09d@brabantsewal.ics
-DESCRIPTION:Nora\nNora\nzaterdag 17 april 2027\nBERGEN OP ZOOM
+UID:7b2ebd12da1e962f6e8691b7a8e9be7a@brabantsewal.ics
+DESCRIPTION:Blackbird\nBlackbird\nzaterdag 17 april\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -1245,8 +1168,8 @@ BEGIN:VEVENT
 SUMMARY:De Zoete Zusjes
 DTSTART;VALUE=DATE:20270418
 UID:019296503ea218641be93393715971ed@brabantsewal.ics
-DESCRIPTION:De Zoete Zusjes\nDe Zoete Zusjes\nzondag 18 april 2027\nBERGEN
-  OP ZOOM
+DESCRIPTION:De Zoete Zusjes\nDe Zoete Zusjes\nzondag 18 april\nBERGEN OP Z
+ OOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -1254,17 +1177,8 @@ BEGIN:VEVENT
 SUMMARY:3JS
 DTSTART;VALUE=DATE:20270421
 UID:bb80c1d1c6206fe2b760a6cf23197b9e@brabantsewal.ics
-DESCRIPTION:3JS\n3JS\nwoensdag 21 april 2027\nBERGEN OP ZOOM
+DESCRIPTION:3JS\n3JS\nwoensdag 21 april\nBERGEN OP ZOOM
 LOCATION:3JS
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Klaas van der Eerden
-DTSTART;VALUE=DATE:20270422
-UID:a51abcbc7831685b0ca97cbdb88745e6@brabantsewal.ics
-DESCRIPTION:Klaas van der Eerden\nKlaas van der Eerden\ndonderdag 22 april
-  2027\nBERGEN OP ZOOM
-LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -1272,7 +1186,16 @@ SUMMARY:Oslo Twins + Alice Mae
 DTSTART;VALUE=DATE:20270422
 UID:5a527df593d10074f47a1839b9a19a55@brabantsewal.ics
 DESCRIPTION:Oslo Twins + Alice Mae\nOslo Twins + Alice Mae\ndonderdag 22 a
- pril 2027\nBERGEN OP ZOOM
+ pril\nBERGEN OP ZOOM
+LOCATION:BERGEN OP ZOOM
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Klaas van der Eerden
+DTSTART;VALUE=DATE:20270422
+UID:a51abcbc7831685b0ca97cbdb88745e6@brabantsewal.ics
+DESCRIPTION:Klaas van der Eerden\nKlaas van der Eerden\ndonderdag 22 april
+ \nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -1280,7 +1203,7 @@ BEGIN:VEVENT
 SUMMARY:The Kik
 DTSTART;VALUE=DATE:20270423
 UID:4ae80dfd2010fe20b4582db0a4fb850d@brabantsewal.ics
-DESCRIPTION:The Kik\nThe Kik\nvrijdag 23 april 2027\nBERGEN OP ZOOM
+DESCRIPTION:The Kik\nThe Kik\nvrijdag 23 april\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -1288,8 +1211,8 @@ BEGIN:VEVENT
 SUMMARY:Kikker is Kikker
 DTSTART;VALUE=DATE:20270424
 UID:c890167dd417a2a60fc172b2d2832a59@brabantsewal.ics
-DESCRIPTION:Kikker is Kikker\nKikker is Kikker\nzaterdag 24 april 2027\nBE
- RGEN OP ZOOM
+DESCRIPTION:Kikker is Kikker\nKikker is Kikker\nzaterdag 24 april\nBERGEN 
+ OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -1298,7 +1221,7 @@ SUMMARY:Koningsdag Bergen op Zoom
 DTSTART;VALUE=DATE:20270427
 UID:8e9d6183c22be197ec6620c10ab01dc2@brabantsewal.ics
 DESCRIPTION:Koningsdag Bergen op Zoom\nKoningsdag Bergen op Zoom\ndinsdag 
- 27 april 2027\nBERGEN OP ZOOM
+ 27 april\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -1306,8 +1229,8 @@ BEGIN:VEVENT
 SUMMARY:Menno Lagerwey
 DTSTART;VALUE=DATE:20270429
 UID:8d90fdf597328fad94d5ae742c4dc080@brabantsewal.ics
-DESCRIPTION:Menno Lagerwey\nMenno Lagerwey\ndonderdag 29 april 2027\nBERGE
- N OP ZOOM
+DESCRIPTION:Menno Lagerwey\nMenno Lagerwey\ndonderdag 29 april\nBERGEN OP 
+ ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -1316,7 +1239,7 @@ SUMMARY:Rapalje met ‘Easy & Free’
 DTSTART;VALUE=DATE:20270501
 UID:ff2ca34440523ac4b9314662961fe14f@brabantsewal.ics
 DESCRIPTION:Rapalje met ‘Easy & Free’\nRapalje met ‘Easy & Free’\n
- zaterdag 1 mei 2027\nHOOGERHEIDE
+ zaterdag 1 mei\nHOOGERHEIDE
 LOCATION:HOOGERHEIDE
 STATUS:CONFIRMED
 END:VEVENT
@@ -1324,7 +1247,7 @@ BEGIN:VEVENT
 SUMMARY:Survivalrun
 DTSTART;VALUE=DATE:20270501
 UID:fe8ee03ef83d9b44a336d9094cc1d4a0@brabantsewal.ics
-DESCRIPTION:Survivalrun\nSurvivalrun\nzaterdag 1 mei 2027\nSTEENBERGEN
+DESCRIPTION:Survivalrun\nSurvivalrun\nzaterdag 1 mei\nSTEENBERGEN
 LOCATION:STEENBERGEN
 STATUS:CONFIRMED
 END:VEVENT
@@ -1333,8 +1256,24 @@ SUMMARY:HIVE Slag om Woensdrecht Run
 DTSTART;VALUE=DATE:20270501
 UID:55cc9409821846d250a95516106cdcd3@brabantsewal.ics
 DESCRIPTION:HIVE Slag om Woensdrecht Run\nHIVE Slag om Woensdrecht Run\nza
- terdag 1 mei 2027\nHOOGERHEIDE
+ terdag 1 mei\nHOOGERHEIDE
 LOCATION:HOOGERHEIDE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Motorbike Day
+DTSTART;VALUE=DATE:20270502
+UID:d9b89024bc99254e45216827d9c01b99@brabantsewal.ics
+DESCRIPTION:Motorbike Day\nMotorbike Day\nzondag 2 mei\nBERGEN OP ZOOM
+LOCATION:BERGEN OP ZOOM
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Kamp
+DTSTART;VALUE=DATE:20270502
+UID:b4d0cdeae1e0dbd4272fde5971d81770@brabantsewal.ics
+DESCRIPTION:Kamp\nKamp\nzondag 2 mei\nBERGEN OP ZOOM
+LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -1342,42 +1281,16 @@ SUMMARY:HIVE Slag om Woensdrecht
 DTSTART;VALUE=DATE:20270502
 UID:4760dbf989a8d86a94eb17aaef1b4ace@brabantsewal.ics
 DESCRIPTION:HIVE Slag om Woensdrecht\nHIVE Slag om Woensdrecht\nzondag 2 m
- ei 2027\nHOOGERHEIDE
+ ei\nHOOGERHEIDE
 LOCATION:HOOGERHEIDE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Kamp
-DTSTART;VALUE=DATE:20270502
-UID:b4d0cdeae1e0dbd4272fde5971d81770@brabantsewal.ics
-DESCRIPTION:Kamp\nKamp\nzondag 2 mei 2027\nBERGEN OP ZOOM
-LOCATION:BERGEN OP ZOOM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Motorbike Day
-DTSTART;VALUE=DATE:20270502
-UID:d9b89024bc99254e45216827d9c01b99@brabantsewal.ics
-DESCRIPTION:Motorbike Day\nMotorbike Day\nzondag 2 mei 2027\nBERGEN OP ZOO
- M
-LOCATION:BERGEN OP ZOOM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Concours Hippique Halsteren
-DTSTART;VALUE=DATE:20270504
-UID:c3f2b3da3d28ebdf03bd37254582c610@brabantsewal.ics
-DESCRIPTION:Concours Hippique Halsteren\nConcours Hippique Halsteren\n4 me
- i 2027 t/m 9 mei 2027\nHALSTEREN
-LOCATION:HALSTEREN
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Aspergefietstocht
 DTSTART;VALUE=DATE:20270506
 UID:e892452563db547d8939ba86939b2a95@brabantsewal.ics
-DESCRIPTION:Aspergefietstocht\nAspergefietstocht\ndonderdag 6 mei 2027\nBE
- RGEN OP ZOOM
+DESCRIPTION:Aspergefietstocht\nAspergefietstocht\ndonderdag 6 mei\nBERGEN 
+ OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -1385,8 +1298,8 @@ BEGIN:VEVENT
 SUMMARY:Op de T Festival
 DTSTART;VALUE=DATE:20270506
 UID:42bd83f753bb4cc38beaafc2b2b5e749@brabantsewal.ics
-DESCRIPTION:Op de T Festival\nOp de T Festival\ndonderdag 6 mei 2027\nBERG
- EN OP ZOOM
+DESCRIPTION:Op de T Festival\nOp de T Festival\ndonderdag 6 mei\nBERGEN OP
+  ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -1395,7 +1308,7 @@ SUMMARY:Triathlon Brabantse Wal
 DTSTART;VALUE=DATE:20270507
 UID:d10fbe5d062f7eb8a864a6d346b6d2a7@brabantsewal.ics
 DESCRIPTION:Triathlon Brabantse Wal\nTriathlon Brabantse Wal\nvrijdag 7 me
- i 2027\nBERGEN OP ZOOM
+ i\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -1403,8 +1316,8 @@ BEGIN:VEVENT
 SUMMARY:Ronde van Ossendrecht
 DTSTART;VALUE=DATE:20270509
 UID:a9306c6358297b81238b360c82f843f8@brabantsewal.ics
-DESCRIPTION:Ronde van Ossendrecht\nRonde van Ossendrecht\nzondag 9 mei 202
- 7\nOSSENDRECHT
+DESCRIPTION:Ronde van Ossendrecht\nRonde van Ossendrecht\nzondag 9 mei\nOS
+ SENDRECHT
 LOCATION:OSSENDRECHT
 STATUS:CONFIRMED
 END:VEVENT
@@ -1412,8 +1325,8 @@ BEGIN:VEVENT
 SUMMARY:Musical Nights
 DTSTART;VALUE=DATE:20270512
 UID:5420fe3b044d4cac4110bd4e892de92c@brabantsewal.ics
-DESCRIPTION:Musical Nights\nMusical Nights\nwoensdag 12 mei 2027\nBERGEN O
- P ZOOM
+DESCRIPTION:Musical Nights\nMusical Nights\nwoensdag 12 mei\nBERGEN OP ZOO
+ M
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -1421,36 +1334,17 @@ BEGIN:VEVENT
 SUMMARY:De Cabaret Club
 DTSTART;VALUE=DATE:20270513
 UID:66856248c108d6f1cd398bf81898132d@brabantsewal.ics
-DESCRIPTION:De Cabaret Club\nDe Cabaret Club\ndonderdag 13 mei 2027\nBERGE
- N OP ZOOM
+DESCRIPTION:De Cabaret Club\nDe Cabaret Club\ndonderdag 13 mei\nBERGEN OP 
+ ZOOM
 LOCATION:BERGEN OP ZOOM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Kermis Lepelstraat
-DTSTART;VALUE=DATE:20270513
-UID:819fa7dad31204f029fb34b6dd6cebf7@brabantsewal.ics
-DESCRIPTION:Kermis Lepelstraat\nKermis Lepelstraat\n13 mei 2027 t/m 17 mei
-  2027\nLEPELSTRAAT
-LOCATION:LEPELSTRAAT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Mariska Bauer
 DTSTART;VALUE=DATE:20270514
 UID:5a4bb4b57eddf229d46cc086c6584868@brabantsewal.ics
-DESCRIPTION:Mariska Bauer\nMariska Bauer\nvrijdag 14 mei 2027\nBERGEN OP Z
- OOM
+DESCRIPTION:Mariska Bauer\nMariska Bauer\nvrijdag 14 mei\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Pinkstertochten
-DTSTART;VALUE=DATE:20270515
-UID:90c2797c07fa1787c8032c4bc76b2ca7@brabantsewal.ics
-DESCRIPTION:Pinkstertochten\nPinkstertochten\n15 mei 2027 en 16 mei 2027\n
- OSSENDRECHT
-LOCATION:OSSENDRECHT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -1458,7 +1352,7 @@ SUMMARY:De Musical Zonder Billen
 DTSTART;VALUE=DATE:20270515
 UID:6fe38b642c8d72700be070d13e808ff4@brabantsewal.ics
 DESCRIPTION:De Musical Zonder Billen\nDe Musical Zonder Billen\nzaterdag 1
- 5 mei 2027\nBERGEN OP ZOOM
+ 5 mei\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -1467,16 +1361,7 @@ SUMMARY:Het Kofferbak Collectief
 DTSTART;VALUE=DATE:20270516
 UID:53e56c79296450d3f52b826fd1bffe72@brabantsewal.ics
 DESCRIPTION:Het Kofferbak Collectief\nHet Kofferbak Collectief\nzondag 16 
- mei 2027\nBERGEN OP ZOOM
-LOCATION:BERGEN OP ZOOM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Doorkomst Roparun Bergen op Zoom
-DTSTART;VALUE=DATE:20270517
-UID:2cf5a82d9e63be1274960da4a0883104@brabantsewal.ics
-DESCRIPTION:Doorkomst Roparun Bergen op Zoom\nDoorkomst Roparun Bergen op 
- Zoom\nmaandag 17 mei 2027\nBERGEN OP ZOOM
+ mei\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -1484,16 +1369,25 @@ BEGIN:VEVENT
 SUMMARY:Braderie Lepelstraat
 DTSTART;VALUE=DATE:20270517
 UID:310a23e74f636de236170c1c142349b6@brabantsewal.ics
-DESCRIPTION:Braderie Lepelstraat\nBraderie Lepelstraat\nmaandag 17 mei 202
- 7\nLEPELSTRAAT
+DESCRIPTION:Braderie Lepelstraat\nBraderie Lepelstraat\nmaandag 17 mei\nLE
+ PELSTRAAT
 LOCATION:LEPELSTRAAT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Doorkomst Roparun Bergen op Zoom
+DTSTART;VALUE=DATE:20270517
+UID:2cf5a82d9e63be1274960da4a0883104@brabantsewal.ics
+DESCRIPTION:Doorkomst Roparun Bergen op Zoom\nDoorkomst Roparun Bergen op 
+ Zoom\nmaandag 17 mei\nBERGEN OP ZOOM
+LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Rundfunk
 DTSTART;VALUE=DATE:20270519
 UID:eddb92d367dce63f4f9f3c6acbd81dff@brabantsewal.ics
-DESCRIPTION:Rundfunk\nRundfunk\nwoensdag 19 mei 2027\nBERGEN OP ZOOM
+DESCRIPTION:Rundfunk\nRundfunk\nwoensdag 19 mei\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -1501,16 +1395,7 @@ BEGIN:VEVENT
 SUMMARY:Huisgenoten
 DTSTART;VALUE=DATE:20270520
 UID:cddb710bb98d18abebb277929fcc9414@brabantsewal.ics
-DESCRIPTION:Huisgenoten\nHuisgenoten\ndonderdag 20 mei 2027\nBERGEN OP ZOO
- M
-LOCATION:BERGEN OP ZOOM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:JazzBoZ
-DTSTART;VALUE=DATE:20270520
-UID:53983f05f0a277d8c4ab3ac58420cf99@brabantsewal.ics
-DESCRIPTION:JazzBoZ\nJazzBoZ\n20 mei 2027 t/m 23 mei 2027\nBERGEN OP ZOOM
+DESCRIPTION:Huisgenoten\nHuisgenoten\ndonderdag 20 mei\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -1518,27 +1403,9 @@ BEGIN:VEVENT
 SUMMARY:Steenbergen Live!
 DTSTART;VALUE=DATE:20270521
 UID:d091d072b7f5a357e9111e79e2b6e238@brabantsewal.ics
-DESCRIPTION:Steenbergen Live!\nSteenbergen Live!\nvrijdag 21 mei 2027\nSTE
- ENBERGEN NB
+DESCRIPTION:Steenbergen Live!\nSteenbergen Live!\nvrijdag 21 mei\nSTEENBER
+ GEN NB
 LOCATION:STEENBERGEN NB
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Wunderbaum en NTGent
-DTSTART;VALUE=DATE:20270522
-UID:13c16faad68dcd7ce1b00bf970946087@brabantsewal.ics
-DESCRIPTION:Wunderbaum en NTGent\nWunderbaum en NTGent\nzaterdag 22 mei 20
- 27\nBERGEN OP ZOOM
-LOCATION:BERGEN OP ZOOM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:90's No Limits
-DTSTART;VALUE=DATE:20270522
-UID:568e25388490285e5ad3e3d4001f4af9@brabantsewal.ics
-DESCRIPTION:90's No Limits\n90's No Limits\nzaterdag 22 mei 2027\nBERGEN O
- P ZOOM
-LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -1546,15 +1413,25 @@ SUMMARY:Martijn Kardol met ‘Voor de vorm’
 DTSTART;VALUE=DATE:20270522
 UID:ecbb81a28696e3a708a6c85784194792@brabantsewal.ics
 DESCRIPTION:Martijn Kardol met ‘Voor de vorm’\nMartijn Kardol met ‘V
- oor de vorm’\nzaterdag 22 mei 2027\nHOOGERHEIDE
+ oor de vorm’\nzaterdag 22 mei\nHOOGERHEIDE
 LOCATION:HOOGERHEIDE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Bing
-DTSTART;VALUE=DATE:20270523
-UID:87dcf739a98d5082fc7e7deb9c102169@brabantsewal.ics
-DESCRIPTION:Bing\nBing\nzondag 23 mei 2027\nBERGEN OP ZOOM
+SUMMARY:90's No Limits
+DTSTART;VALUE=DATE:20270522
+UID:568e25388490285e5ad3e3d4001f4af9@brabantsewal.ics
+DESCRIPTION:90's No Limits\n90's No Limits\nzaterdag 22 mei\nBERGEN OP ZOO
+ M
+LOCATION:BERGEN OP ZOOM
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Wunderbaum en NTGent
+DTSTART;VALUE=DATE:20270522
+UID:13c16faad68dcd7ce1b00bf970946087@brabantsewal.ics
+DESCRIPTION:Wunderbaum en NTGent\nWunderbaum en NTGent\nzaterdag 22 mei\nB
+ ERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -1562,9 +1439,17 @@ BEGIN:VEVENT
 SUMMARY:Ronde van Hoogerheide
 DTSTART;VALUE=DATE:20270523
 UID:c036dc7625bf856f2f3c02bf027421a8@brabantsewal.ics
-DESCRIPTION:Ronde van Hoogerheide\nRonde van Hoogerheide\nzondag 23 mei 20
- 27\nHOOGERHEIDE
+DESCRIPTION:Ronde van Hoogerheide\nRonde van Hoogerheide\nzondag 23 mei\nH
+ OOGERHEIDE
 LOCATION:HOOGERHEIDE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bing
+DTSTART;VALUE=DATE:20270523
+UID:87dcf739a98d5082fc7e7deb9c102169@brabantsewal.ics
+DESCRIPTION:Bing\nBing\nzondag 23 mei\nBERGEN OP ZOOM
+LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -1572,26 +1457,8 @@ SUMMARY:Music & Wonders of The Beatles
 DTSTART;VALUE=DATE:20270527
 UID:f90275c3a10d6bc3e96ddcccb69a19f4@brabantsewal.ics
 DESCRIPTION:Music & Wonders of The Beatles\nMusic & Wonders of The Beatles
- \ndonderdag 27 mei 2027\nBERGEN OP ZOOM
+ \ndonderdag 27 mei\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ProefMei
-DTSTART;VALUE=DATE:20270527
-UID:96f5b5c3a04d06431fb30163eb70870e@brabantsewal.ics
-DESCRIPTION:ProefMei\nProefMei\n27 mei 2027 t/m 30 mei 2027\nBERGEN OP ZOO
- M
-LOCATION:BERGEN OP ZOOM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Koos Moerenhout Classic
-DTSTART;VALUE=DATE:20270529
-UID:0cbda0e75c61ddf104573def5da19694@brabantsewal.ics
-DESCRIPTION:Koos Moerenhout Classic\nKoos Moerenhout Classic\nzaterdag 29 
- mei 2027\nSTEENBERGEN
-LOCATION:STEENBERGEN
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -1599,25 +1466,24 @@ SUMMARY:Eric-Jan Overbeek & The Fats Domino Tribute Band
 DTSTART;VALUE=DATE:20270529
 UID:0c19717fed766900f5b3f18f3bd89332@brabantsewal.ics
 DESCRIPTION:Eric-Jan Overbeek & The Fats Domino Tribute Band\nEric-Jan Ove
- rbeek & The Fats Domino Tribute Band\nzaterdag 29 mei 2027\nHOOGERHEIDE
+ rbeek & The Fats Domino Tribute Band\nzaterdag 29 mei\nHOOGERHEIDE
 LOCATION:HOOGERHEIDE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Wandelavondvierdaagse Bergen op Zoom
-DTSTART;VALUE=DATE:20270601
-UID:6ffc4898e4c6a94b075433576449905b@brabantsewal.ics
-DESCRIPTION:Wandelavondvierdaagse Bergen op Zoom\nWandelavondvierdaagse Be
- rgen op Zoom\n1 juni 2027 t/m 4 juni 2027\nBERGEN OP ZOOM
-LOCATION:BERGEN OP ZOOM
+SUMMARY:Koos Moerenhout Classic
+DTSTART;VALUE=DATE:20270529
+UID:0cbda0e75c61ddf104573def5da19694@brabantsewal.ics
+DESCRIPTION:Koos Moerenhout Classic\nKoos Moerenhout Classic\nzaterdag 29 
+ mei\nSTEENBERGEN
+LOCATION:STEENBERGEN
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Jakop Ahlbom
 DTSTART;VALUE=DATE:20270602
 UID:d0210d89ec819e17df6f72b70650df80@brabantsewal.ics
-DESCRIPTION:Jakop Ahlbom\nJakop Ahlbom\nwoensdag 2 juni 2027\nBERGEN OP ZO
- OM
+DESCRIPTION:Jakop Ahlbom\nJakop Ahlbom\nwoensdag 2 juni\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -1625,17 +1491,7 @@ BEGIN:VEVENT
 SUMMARY:Johnny de Mol
 DTSTART;VALUE=DATE:20270603
 UID:6089d0449207f6d09b11d380d2203df1@brabantsewal.ics
-DESCRIPTION:Johnny de Mol\nJohnny de Mol\ndonderdag 3 juni 2027\nBERGEN OP
-  ZOOM
-LOCATION:BERGEN OP ZOOM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Ibiza Market
-DTSTART;VALUE=DATE:20270605
-UID:faf0fb807782212eaf414913c5fbe905@brabantsewal.ics
-DESCRIPTION:Ibiza Market\nIbiza Market\n5 juni 2027 en 6 juni 2027\nBERGEN
-  OP ZOOM
+DESCRIPTION:Johnny de Mol\nJohnny de Mol\ndonderdag 3 juni\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -1643,8 +1499,8 @@ BEGIN:VEVENT
 SUMMARY:Brabantse Wal Marathon
 DTSTART;VALUE=DATE:20270606
 UID:b8b8a1992bde81318bd1a1de9dfea93c@brabantsewal.ics
-DESCRIPTION:Brabantse Wal Marathon\nBrabantse Wal Marathon\nzondag 6 juni 
- 2027\nBERGEN OP ZOOM
+DESCRIPTION:Brabantse Wal Marathon\nBrabantse Wal Marathon\nzondag 6 juni
+ \nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -1654,7 +1510,7 @@ DTSTART;VALUE=DATE:20270612
 UID:ea6a2387ba23f38b8a6b329ff0883eff@brabantsewal.ics
 DESCRIPTION:Ode aan Pink Floyd\,” Echoes of A Distant Time” Part Two\n
  Ode aan Pink Floyd\,” Echoes of A Distant Time” Part Two\nzaterdag 12 
- juni 2027\nBERGEN OP ZOOM
+ juni\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -1663,24 +1519,15 @@ SUMMARY:Merijntje Gijzen Braderie
 DTSTART;VALUE=DATE:20270613
 UID:816f5a7cd7d8e764b288fe607d20f101@brabantsewal.ics
 DESCRIPTION:Merijntje Gijzen Braderie\nMerijntje Gijzen Braderie\nzondag 1
- 3 juni 2027\nNIEUW-VOSSEMEER
+ 3 juni\nNIEUW-VOSSEMEER
 LOCATION:NIEUW-VOSSEMEER
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Nationale Archeologiedagen
-DTSTART;VALUE=DATE:20270619
-UID:2037e0704f100253e286801481ba0a55@brabantsewal.ics
-DESCRIPTION:Nationale Archeologiedagen\nNationale Archeologiedagen\n19 jun
- i 2027 en 20 juni 2027\nBERGEN OP ZOOM
-LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Reuzenstoet
 DTSTART;VALUE=DATE:20270620
 UID:ba5e35d40266377f809a5ae42ac8704e@brabantsewal.ics
-DESCRIPTION:Reuzenstoet\nReuzenstoet\nzondag 20 juni 2027\nBERGEN OP ZOOM
+DESCRIPTION:Reuzenstoet\nReuzenstoet\nzondag 20 juni\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -1688,17 +1535,7 @@ BEGIN:VEVENT
 SUMMARY:Maria Ommegang
 DTSTART;VALUE=DATE:20270627
 UID:b2dece54681e3beb00494865bd2b5273@brabantsewal.ics
-DESCRIPTION:Maria Ommegang\nMaria Ommegang\nzondag 27 juni 2027\nBERGEN OP
-  ZOOM
-LOCATION:BERGEN OP ZOOM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Beachvolleybaltoernooi Bergen op Zoom
-DTSTART;VALUE=DATE:20270701
-UID:c675d2edec84770f0a2c9668bfc4a7aa@brabantsewal.ics
-DESCRIPTION:Beachvolleybaltoernooi Bergen op Zoom\nBeachvolleybaltoernooi 
- Bergen op Zoom\n1 juli 2027 t/m 4 juli 2027\nBERGEN OP ZOOM
+DESCRIPTION:Maria Ommegang\nMaria Ommegang\nzondag 27 juni\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -1706,8 +1543,8 @@ BEGIN:VEVENT
 SUMMARY:Groen Gras Festival
 DTSTART;VALUE=DATE:20270703
 UID:17483b5cd5898b9e592ecbab0f2e6c48@brabantsewal.ics
-DESCRIPTION:Groen Gras Festival\nGroen Gras Festival\nzaterdag 3 juli 2027
- \nLEPELSTRAAT
+DESCRIPTION:Groen Gras Festival\nGroen Gras Festival\nzaterdag 3 juli\nLEP
+ ELSTRAAT
 LOCATION:LEPELSTRAAT
 STATUS:CONFIRMED
 END:VEVENT
@@ -1715,17 +1552,8 @@ BEGIN:VEVENT
 SUMMARY:Borgvlietse Jaarmarkt
 DTSTART;VALUE=DATE:20270704
 UID:79baad37b378f9c741868ad96ed50a3e@brabantsewal.ics
-DESCRIPTION:Borgvlietse Jaarmarkt\nBorgvlietse Jaarmarkt\nzondag 4 juli 20
- 27\nBERGEN OP ZOOM
-LOCATION:BERGEN OP ZOOM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:De Krabbenfoor
-DTSTART;VALUE=DATE:20270722
-UID:ea189dc457e614d9dbccca276b49a6f2@brabantsewal.ics
-DESCRIPTION:De Krabbenfoor\nDe Krabbenfoor\n22 juli 2027 t/m 25 juli 2027
- \nBERGEN OP ZOOM
+DESCRIPTION:Borgvlietse Jaarmarkt\nBorgvlietse Jaarmarkt\nzondag 4 juli\nB
+ ERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -1733,8 +1561,8 @@ BEGIN:VEVENT
 SUMMARY:Tractorpulling Halsteren
 DTSTART;VALUE=DATE:20270731
 UID:0a1f1b85cdd1fbdbe22c882281fa56a6@brabantsewal.ics
-DESCRIPTION:Tractorpulling Halsteren\nTractorpulling Halsteren\n31 juli 20
- 27 en 1 augustus 2027\nHALSTEREN
+DESCRIPTION:Tractorpulling Halsteren\nTractorpulling Halsteren\n31 juli en
+  1 augustus\nHALSTEREN
 LOCATION:HALSTEREN
 STATUS:CONFIRMED
 END:VEVENT
@@ -1742,8 +1570,8 @@ BEGIN:VEVENT
 SUMMARY:Brabantse Waltocht
 DTSTART;VALUE=DATE:20270821
 UID:b140a800ef844251dc1e5132c952da24@brabantsewal.ics
-DESCRIPTION:Brabantse Waltocht\nBrabantse Waltocht\nzaterdag 21 augustus 2
- 027\nHOOGERHEIDE
+DESCRIPTION:Brabantse Waltocht\nBrabantse Waltocht\nzaterdag 21 augustus\n
+ HOOGERHEIDE
 LOCATION:HOOGERHEIDE
 STATUS:CONFIRMED
 END:VEVENT
@@ -1752,16 +1580,7 @@ SUMMARY:Rommelmarkt Bommesee
 DTSTART;VALUE=DATE:20270829
 UID:576495cdd4997a1ef525bd68d483c95a@brabantsewal.ics
 DESCRIPTION:Rommelmarkt Bommesee\nRommelmarkt Bommesee\nzondag 29 augustus
-  2027\nBERGEN OP ZOOM
-LOCATION:BERGEN OP ZOOM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Amerikanendag Café Die Twee
-DTSTART;VALUE=DATE:20270905
-UID:0aa5d8e844ea0510f55810c362dfc1ef@brabantsewal.ics
-DESCRIPTION:Amerikanendag Café Die Twee\nAmerikanendag Café Die Twee\nzo
- ndag 5 september 2027\nBERGEN OP ZOOM
+ \nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -1770,16 +1589,25 @@ SUMMARY:Spelen bij de Peperbus
 DTSTART;VALUE=DATE:20270905
 UID:e478ea50130a484af927a1108c478bcf@brabantsewal.ics
 DESCRIPTION:Spelen bij de Peperbus\nSpelen bij de Peperbus\nzondag 5 septe
- mber 2027\nBERGEN OP ZOOM
+ mber\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:PopMonument
+SUMMARY:Amerikanendag Café Die Twee
+DTSTART;VALUE=DATE:20270905
+UID:0aa5d8e844ea0510f55810c362dfc1ef@brabantsewal.ics
+DESCRIPTION:Amerikanendag Café Die Twee\nAmerikanendag Café Die Twee\nzo
+ ndag 5 september\nBERGEN OP ZOOM
+LOCATION:BERGEN OP ZOOM
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Platen en CD beurs
 DTSTART;VALUE=DATE:20270911
-UID:830f0e7bf46ec5255456be09a0d762f7@brabantsewal.ics
-DESCRIPTION:PopMonument\nPopMonument\nzaterdag 11 september 2027\nBERGEN O
- P ZOOM
+UID:2262c1edf5deed46c34c7e9c1ada9d0e@brabantsewal.ics
+DESCRIPTION:Platen en CD beurs\nPlaten en CD beurs\nzaterdag 11 september
+ \nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -1787,26 +1615,17 @@ BEGIN:VEVENT
 SUMMARY:Tractor Defilé
 DTSTART;VALUE=DATE:20270911
 UID:9e24ffb8972f568b4f3c8b335413cd2b@brabantsewal.ics
-DESCRIPTION:Tractor Defilé\nTractor Defilé\nzaterdag 11 september 2027\n
- WOENSDRECHT
+DESCRIPTION:Tractor Defilé\nTractor Defilé\nzaterdag 11 september\nWOENS
+ DRECHT
 LOCATION:WOENSDRECHT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Platen en CD beurs
+SUMMARY:PopMonument
 DTSTART;VALUE=DATE:20270911
-UID:2262c1edf5deed46c34c7e9c1ada9d0e@brabantsewal.ics
-DESCRIPTION:Platen en CD beurs\nPlaten en CD beurs\nzaterdag 11 september 
- 2027\nBERGEN OP ZOOM
-LOCATION:BERGEN OP ZOOM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Open Monumentendag Bergen op Zoom
-DTSTART;VALUE=DATE:20270911
-UID:3af64d11202e8170ab0a1ebe480603c7@brabantsewal.ics
-DESCRIPTION:Open Monumentendag Bergen op Zoom\nOpen Monumentendag Bergen o
- p Zoom\n11 september 2027 en 12 september 2027\nBERGEN OP ZOOM
+UID:830f0e7bf46ec5255456be09a0d762f7@brabantsewal.ics
+DESCRIPTION:PopMonument\nPopMonument\nzaterdag 11 september\nBERGEN OP ZOO
+ M
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -1815,34 +1634,16 @@ SUMMARY:Woensdrechtse Boerendag
 DTSTART;VALUE=DATE:20270912
 UID:c8a2f8d164b69d5006701d64de4cf1f8@brabantsewal.ics
 DESCRIPTION:Woensdrechtse Boerendag\nWoensdrechtse Boerendag\nzondag 12 se
- ptember 2027\nHoogerheide
+ ptember\nHoogerheide
 LOCATION:Brabantse Wal
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Korenfestival Bergen op Zoom
-DTSTART;VALUE=DATE:20270918
-UID:895c46892b5f501a708971d36ac9869b@brabantsewal.ics
-DESCRIPTION:Korenfestival Bergen op Zoom\nKorenfestival Bergen op Zoom\n18
-  september 2027 en 19 september 2027\nBERGEN OP ZOOM
-LOCATION:BERGEN OP ZOOM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Braderie Halsteren
-DTSTART;VALUE=DATE:20270918
-UID:1950088d66bfcc87258fbaf429bbfe60@brabantsewal.ics
-DESCRIPTION:Braderie Halsteren\nBraderie Halsteren\n18 september 2027 en 1
- 9 september 2027\nHALSTEREN
-LOCATION:HALSTEREN
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Bergs Bierfestival
 DTSTART;VALUE=DATE:20270918
 UID:e5a3e3c8aa89616124e04b68394ebbbd@brabantsewal.ics
-DESCRIPTION:Bergs Bierfestival\nBergs Bierfestival\nzaterdag 18 september 
- 2027\nBERGEN OP ZOOM
+DESCRIPTION:Bergs Bierfestival\nBergs Bierfestival\nzaterdag 18 september
+ \nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -1850,9 +1651,27 @@ BEGIN:VEVENT
 SUMMARY:Krabbentocht
 DTSTART;VALUE=DATE:20270918
 UID:e2f574ba296229e3a7e38ac6100a5dc7@brabantsewal.ics
-DESCRIPTION:Krabbentocht\nKrabbentocht\nzaterdag 18 september 2027\nBERGEN
-  OP ZOOM
+DESCRIPTION:Krabbentocht\nKrabbentocht\nzaterdag 18 september\nBERGEN OP Z
+ OOM
 LOCATION:BERGEN OP ZOOM
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bergs Krabbefestival
+DTSTART;VALUE=DATE:20270926
+UID:097f35912c52c8ccb624913b606ebdd1@brabantsewal.ics
+DESCRIPTION:Bergs Krabbefestival\nBergs Krabbefestival\nzondag 26 septembe
+ r\nBERGEN OP ZOOM
+LOCATION:BERGEN OP ZOOM
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lampionnenoptocht Sint Maarten Halsteren
+DTSTART;VALUE=DATE:20271111
+UID:9ee4685ab046c1574de7cec29de01769@brabantsewal.ics
+DESCRIPTION:Lampionnenoptocht Sint Maarten Halsteren\nLampionnenoptocht Si
+ nt Maarten Halsteren\ndonderdag 11 november\nHALSTEREN
+LOCATION:HALSTEREN
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -1860,7 +1679,7 @@ SUMMARY:Ellefde van d'n Ellefde
 DTSTART;VALUE=DATE:20271111
 UID:a7098806a89238d040d2132ede702b55@brabantsewal.ics
 DESCRIPTION:Ellefde van d'n Ellefde\nEllefde van d'n Ellefde\ndonderdag 11
-  november 2027\nBERGEN OP ZOOM
+  november\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -1869,7 +1688,7 @@ SUMMARY:Intocht Sinterklaas Bergen op Zoom
 DTSTART;VALUE=DATE:20271113
 UID:943ff4c2c9c4e355041052634fe56435@brabantsewal.ics
 DESCRIPTION:Intocht Sinterklaas Bergen op Zoom\nIntocht Sinterklaas Bergen
-  op Zoom\nzaterdag 13 november 2027\nBERGEN OP ZOOM
+  op Zoom\nzaterdag 13 november\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -1878,7 +1697,7 @@ SUMMARY:Vestingloop Bergen op Zoom
 DTSTART;VALUE=DATE:20271114
 UID:4e4952b5bb111469a4914ead1b5c92b7@brabantsewal.ics
 DESCRIPTION:Vestingloop Bergen op Zoom\nVestingloop Bergen op Zoom\nzondag
-  14 november 2027\nBERGEN OP ZOOM
+  14 november\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
@@ -1887,16 +1706,16 @@ SUMMARY:Intocht Sinterklaas Halsteren
 DTSTART;VALUE=DATE:20271120
 UID:0412e09439f78a09fe3c8a92316c4882@brabantsewal.ics
 DESCRIPTION:Intocht Sinterklaas Halsteren\nIntocht Sinterklaas Halsteren\n
- zaterdag 20 november 2027\nHALSTEREN
+ zaterdag 20 november\nHALSTEREN
 LOCATION:HALSTEREN
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Sinterklaaslampionnenoptocht
-DTSTART;VALUE=DATE:20261203
-UID:d44dc28e9c9d6b225bcfa159b34816c6@brabantsewal.ics
+DTSTART;VALUE=DATE:20271203
+UID:e0d475484966992cd444f051bac39ff1@brabantsewal.ics
 DESCRIPTION:Sinterklaaslampionnenoptocht\nSinterklaaslampionnenoptocht\nvr
- ijdag 3 december 2027\nBERGEN OP ZOOM
+ ijdag 3 december\nBERGEN OP ZOOM
 LOCATION:BERGEN OP ZOOM
 STATUS:CONFIRMED
 END:VEVENT
